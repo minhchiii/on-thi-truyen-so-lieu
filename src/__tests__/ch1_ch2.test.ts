@@ -182,8 +182,7 @@ describe('Structural, ID & Quota Integrity (Ch 1 & Ch 2)', () => {
     expect(chapter1.sections.some((s) => s.diagramId === 'httt-5-block')).toBe(true);
     expect(chapter1.exercises.length).toBeGreaterThanOrEqual(6);
     expect(chapter1.exercises.length).toBe(8);
-    expect(chapter1.quizzes.length).toBeGreaterThanOrEqual(18);
-    expect(chapter1.quizzes.length).toBe(24);
+    expect(chapter1.quizzes.length).toBeGreaterThanOrEqual(24);
 
     expect(chapter2.id).toBe('ch2');
     expect(chapter2.number).toBe(2);
@@ -193,8 +192,7 @@ describe('Structural, ID & Quota Integrity (Ch 1 & Ch 2)', () => {
     expect(chapter2.sections.find((s) => s.code === '2.4')?.diagramId).toBe('channel-venn');
     expect(chapter2.exercises.length).toBeGreaterThanOrEqual(10);
     expect(chapter2.exercises.length).toBe(14);
-    expect(chapter2.quizzes.length).toBeGreaterThanOrEqual(25);
-    expect(chapter2.quizzes.length).toBe(32);
+    expect(chapter2.quizzes.length).toBeGreaterThanOrEqual(32);
   });
 
   it('has unique safe IDs and preserves storage.test.ts compatibility invariants', () => {

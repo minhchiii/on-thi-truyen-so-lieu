@@ -94,16 +94,29 @@ export function tokenizeMathText(input: string): MathToken[] {
   return tokens;
 }
 
+const katexCache = new Map<string, string | null>();
+
 function renderKatexHtml(latex: string, displayMode: boolean): string | null {
+  const cacheKey = `${displayMode ? '1' : '0'}:${latex}`;
+  const cached = katexCache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached;
+  }
+  let html: string | null;
   try {
-    return katex.renderToString(latex, {
+    html = katex.renderToString(latex, {
       displayMode,
       throwOnError: false,
       strict: 'ignore'
     });
   } catch {
-    return null;
+    html = null;
   }
+  if (katexCache.size > 4000) {
+    katexCache.clear();
+  }
+  katexCache.set(cacheKey, html);
+  return html;
 }
 
 type InlineNode =
@@ -382,7 +395,11 @@ export interface MathTextProps {
   className?: string;
 }
 
-export function MathText({ text, block = false, className }: MathTextProps) {
+export const MathText = React.memo(function MathText({
+  text,
+  block = false,
+  className
+}: MathTextProps) {
   if (block) {
     const trimmed = text.trim();
     if (!trimmed) {
@@ -468,4 +485,4 @@ export function MathText({ text, block = false, className }: MathTextProps) {
   flushInlineRun(tokens.length);
 
   return <span className={className}>{elements}</span>;
-}
+});

@@ -1,4 +1,6 @@
 import type { ChapterContent } from '../types/course';
+import { mergeQuizBank } from './examMeta';
+import { chapter3ExistingMeta, chapter3ExamQuizzes } from './exams_ch3';
 
 export const chapter3: ChapterContent = {
   id: 'ch3',
@@ -351,7 +353,7 @@ export const chapter3: ChapterContent = {
       sourceRef: '  ôn tập/CÂU HỎI ÔN TẬP 2023,2024.docx; C2 CSLTM.docx dòng 320; giữa kì 2024'
     }
   ],
-  quizzes: [
+  quizzes: mergeQuizBank([
     {
       id: 'ch3-q-1',
       type: 'mcq',
@@ -684,5 +686,5 @@ export const chapter3: ChapterContent = {
         '$a_i(x) = 1 + x + x^2 \\implies x^3 a_i(x) = x^3 + x^4 + x^5$. Chia $(x^5 + x^4 + x^3)$ cho $(x^3 + x + 1)$ trên $GF(2)$ được thương $x^2 + x$ và phần dư $r(x) = x \\leftrightarrow 010$. Ghép $r(x) + x^3 a_i(x) = x + x^3 + x^4 + x^5 \\leftrightarrow 0101110$.',
       sourceRef: '  ôn tập/CÂU HỎI ÔN TẬP 2023,2024.docx Câu 2c'
     }
-  ]
+  ], chapter3ExistingMeta, chapter3ExamQuizzes)
 };

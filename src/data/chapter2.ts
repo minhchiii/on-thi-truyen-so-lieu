@@ -1,4 +1,6 @@
 import type { ChapterContent } from '../types/course';
+import { mergeQuizBank } from './examMeta';
+import { chapter2ExistingMeta, chapter2ExamQuizzes } from './exams_ch2';
 
 export const chapter2: ChapterContent = {
   id: 'ch2',
@@ -577,7 +579,7 @@ export const chapter2: ChapterContent = {
       sourceRef: 'ÔN TẬP MÔN CSLLTT.pdf Ví dụ 1'
     }
   ],
-  quizzes: [
+  quizzes: mergeQuizBank([
     {
       id: 'ch2-q-1',
       type: 'mcq',
@@ -990,5 +992,5 @@ export const chapter2: ChapterContent = {
         'Theo `Chương 2.pdf` tr.35, $T_k < T_n$ là kênh nén tin; theo `Đáp án lớp thầy Đoàn.pdf` Câu 19, tham số quan trọng bậc nhất của nguồn tin là Entropie của nguồn.',
       sourceRef: 'Chương 2.pdf tr.35; Đáp án lớp thầy Đoàn.pdf Câu 19'
     }
-  ]
+  ], chapter2ExistingMeta, chapter2ExamQuizzes)
 };

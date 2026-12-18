@@ -194,6 +194,12 @@ export function ExercisesView({
                 </div>
               </div>
             )}
+
+            {ex.sourceRef && (
+              <div className="source-meta" data-testid={`exercise-source-${ex.id}`}>
+                Nguồn: {ex.sourceRef}
+              </div>
+            )}
           </article>
         );
       })}

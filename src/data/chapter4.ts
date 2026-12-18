@@ -1,4 +1,6 @@
 import type { ChapterContent } from '../types/course';
+import { mergeQuizBank } from './examMeta';
+import { chapter4ExistingMeta, chapter4ExamQuizzes } from './exams_ch4';
 
 export const chapter4: ChapterContent = {
   id: 'ch4',
@@ -311,7 +313,7 @@ export const chapter4: ChapterContent = {
       sourceRef: 'Chương 4.pdf tr.42–43; Đề thi K17 Câu 12'
     }
   ],
-  quizzes: [
+  quizzes: mergeQuizBank([
     {
       id: 'ch4-q-1',
       type: 'mcq',
@@ -656,5 +658,5 @@ export const chapter4: ChapterContent = {
         '$E = \\int_{-\\infty}^{\\infty} x^2(t)\\,dt = A^2 \\cdot \\tau = 3^2 \\times 2 = 18\\text{ J}$.',
       sourceRef: 'Chương 4.pdf tr.10 (4.6)'
     }
-  ]
+  ], chapter4ExistingMeta, chapter4ExamQuizzes)
 };

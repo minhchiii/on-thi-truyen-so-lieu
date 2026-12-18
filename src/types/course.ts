@@ -59,6 +59,7 @@ export interface QuizQuestion {
   numericTolerance?: number;
   explanation: string;
   sourceRef?: string;
+  examTags?: string[];
 }
 
 export interface ChapterContent {

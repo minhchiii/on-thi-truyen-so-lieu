@@ -1,4 +1,6 @@
 import type { ChapterContent } from '../types/course';
+import { mergeQuizBank } from './examMeta';
+import { chapter1ExistingMeta, chapter1ExamQuizzes } from './exams_ch1';
 
 export const chapter1: ChapterContent = {
   id: 'ch1',
@@ -311,7 +313,7 @@ export const chapter1: ChapterContent = {
       sourceRef: 'Chương 1.pdf tr.20; giữa kì 2024 L06 Câu 23; Kỹ thuật truyền số liệu chương 1.docx Câu 1, 17, 21, 31'
     }
   ],
-  quizzes: [
+  quizzes: mergeQuizBank([
     {
       id: 'ch1-q-1',
       type: 'mcq',
@@ -685,5 +687,5 @@ export const chapter1: ChapterContent = {
         'Theo đề kiểm tra điều kiện `giữa kì 2024 L06` Câu 8, đối với con người, kênh thị giác có tốc độ tiếp nhận và khả năng thông qua thông tin lớn nhất.',
       sourceRef: 'giữa kì 2024 L06 Câu 8'
     }
-  ]
+  ], chapter1ExistingMeta, chapter1ExamQuizzes)
 };
