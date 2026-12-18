@@ -89,7 +89,6 @@ export function ExercisesView({
               <div className="chip-row">
                 <span className="chip">{ex.topic}</span>
                 <span className="chip">{ex.difficulty}</span>
-                {ex.sourceRef && <span className="chip">{ex.sourceRef}</span>}
               </div>
             </div>
 

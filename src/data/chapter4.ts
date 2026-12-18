@@ -172,7 +172,7 @@ export const chapter4: ChapterContent = {
       topic: 'Phân tích phổ tuần hoàn',
       difficulty: 'Trung bình',
       prompt:
-        'Giải bài tập 1 trong `CƠ SỞ LÝ THUYẾT TÍN HIỆU W.docx`: Một dãy xung vuông tuần hoàn chu kỳ $T$, độ rộng xung $\\tau$, biên độ $A$ đối xứng qua gốc $t=0$ ($x(t) = A$ khi $|t| \\le \\tau/2$ và $0$ trên phần còn lại của chu kỳ). Hãy tính hệ số $a_0$ (khớp $\\frac{1}{2}a_0$), hệ số phổ phức $C_n$ và phổ biên độ $|C_n|$.',
+        'Một dãy xung vuông tuần hoàn chu kỳ $T$, độ rộng xung $\\tau$, biên độ $A$ đối xứng qua gốc $t=0$ ($x(t) = A$ khi $|t| \\le \\tau/2$ và $0$ trên phần còn lại của chu kỳ). Hãy tính hệ số $a_0$ (khớp $\\frac{1}{2}a_0$), hệ số phổ phức $C_n$ và phổ biên độ $|C_n|$.',
       hint: 'Tính $C_n = \\frac{1}{T}\\int_{-\\tau/2}^{\\tau/2} A e^{-jn\\omega_0 t}\\,dt$ với $\\omega_0 = 2\\pi/T$.',
       steps: [
         'Thành phần một chiều: $a_0 = \\frac{2}{T}\\int_{-\\tau/2}^{\\tau/2} A\\,dt = \\frac{2A\\tau}{T}$, do đó hằng số trung bình $\\frac{1}{2}a_0 = \\frac{A\\tau}{T} = C_0$.',
@@ -188,7 +188,7 @@ export const chapter4: ChapterContent = {
       topic: 'Biến đổi Fourier & Parseval',
       difficulty: 'Trung bình',
       prompt:
-        'Cho một xung vuông đơn $x(t)$ có biên độ $A = 2$, độ rộng $\\tau = 0.5\\text{ s}$ đối xứng qua $t=0$. (a) Áp dụng **Định lý Parseval** (4.6) tính năng lượng $E$ của xung. (b) Nếu nén thời gian xung thành $y(t) = x(2t)$ và dịch trễ $z(t) = x(t - 3)$, phổ biên độ $|Y(\\omega)|$ và $|Z(\\omega)|$ thay đổi như thế nào?',
+        'Cho một xung vuông đơn $x(t)$ có biên độ $A = 2$, độ rộng $\\tau = 0.5\\text{ s}$ đối xứng qua $t=0$. (a) Tính năng lượng $E$ của xung. (b) Nếu nén thời gian xung thành $y(t) = x(2t)$ và dịch trễ $z(t) = x(t - 3)$, phổ biên độ $|Y(\\omega)|$ và $|Z(\\omega)|$ thay đổi như thế nào?',
       hint: 'Tính năng lượng trực tiếp trên miền thời gian $E = \\int x^2(t)\\,dt$ theo Parseval; dùng $x(at) \\leftrightarrow \\frac{1}{|a|}X(\\omega/a)$ và $x(t-t_0) \\leftrightarrow e^{-j\\omega t_0}X(\\omega)$.',
       checkPrompt: 'Tính năng lượng $E$ của xung vuông $A = 2, \\tau = 0.5\\text{ s}$:',
       expectedShortAnswer: '2',
@@ -206,7 +206,7 @@ export const chapter4: ChapterContent = {
       topic: 'Tín hiệu ngẫu nhiên',
       difficulty: 'Vận dụng',
       prompt:
-        'Giải bài tập 2 trong `CƠ SỞ LÝ THUYẾT TÍN HIỆU W.docx`: Cho dãy xung điện báo ngẫu nhiên nhận hai giá trị $+h$ và $-h$ với cùng xác suất $1/2$, giữ nguyên giá trị trong các khoảng thời gian độ dài $T$ (lấy gốc thời gian ngẫu nhiên đều) và độc lập giữa các khoảng. Tính kỳ vọng $m_x$, phương sai $D_x$ và hàm tự tương quan $R(\\tau)$.',
+        'Cho dãy xung điện báo ngẫu nhiên nhận hai giá trị $+h$ và $-h$ với cùng xác suất $1/2$, giữ nguyên giá trị trong các khoảng thời gian độ dài $T$ (lấy gốc thời gian ngẫu nhiên đều) và độc lập giữa các khoảng. Tính kỳ vọng $m_x$, phương sai $D_x$ và hàm tự tương quan $R(\\tau)$.',
       hint: 'Đây là **QTNN quy tâm** ($m_x = 0$). Xét hai trường hợp $|\\tau| > T$ (độc lập) và $|\\tau| \\le T$ (cùng thuộc một xung với xác suất $1 - |\\tau|/T$).',
       checkPrompt: 'Kỳ vọng toán học $m_x$ của quá trình điện báo $\\pm h$ đối xứng bằng bao nhiêu?',
       expectedShortAnswer: '0',
@@ -226,7 +226,7 @@ export const chapter4: ChapterContent = {
       topic: 'Wiener–Khinchin',
       difficulty: 'Vận dụng',
       prompt:
-        'Một quá trình ngẫu nhiên dừng quy tâm có hàm tự tương quan $R(\\tau) = D e^{-\\alpha|\\tau|}$ (với $D > 0, \\alpha > 0$). Hãy áp dụng **biến đổi Wiener–Khinchin** (4.20) để tìm mật độ phổ công suất $G(\\omega)$ và kiểm tra giá trị cực đại $G(0)$.',
+        'Một quá trình ngẫu nhiên dừng quy tâm có hàm tự tương quan $R(\\tau) = D e^{-\\alpha|\\tau|}$ (với $D > 0, \\alpha > 0$). Hãy áp dụng **biến đổi Wiener–Khinchin** để tìm mật độ phổ công suất $G(\\omega)$ và kiểm tra giá trị cực đại $G(0)$.',
       hint: 'Tách tích phân $\\int_{-\\infty}^{\\infty} e^{-\\alpha|\\tau|} e^{-j\\omega\\tau}\\,d\\tau$ thành tổng trên $(-\\infty, 0]$ và $[0, \\infty)$, hoặc viết $2\\int_0^\\infty e^{-\\alpha\\tau}\\cos(\\omega\\tau)\\,d\\tau$.',
       steps: [
         'Áp dụng công thức Wiener–Khinchin (4.20): $G(\\omega) = \\int_{-\\infty}^{\\infty} D e^{-\\alpha|\\tau|} e^{-j\\omega\\tau}\\,d\\tau$.',
@@ -239,11 +239,11 @@ export const chapter4: ChapterContent = {
     },
     {
       id: 'ch4-ex-7',
-      title: 'Tính bề rộng phổ công suất Δω theo công thức (4.22)',
+      title: 'Tính bề rộng phổ công suất Δω',
       topic: 'Bề rộng phổ công suất',
       difficulty: 'Trung bình',
       prompt:
-        'Một nhiễu băng thông có mật độ phổ công suất $G(\\omega) = \\frac{G_0}{1 + (\\omega / \\omega_c)^2}$ với tần số cắt $\\omega_c = 1000\\text{ rad/s}$. Hãy tính bề rộng phổ công suất tương đương $\\Delta\\omega$ theo công thức (4.22).',
+        'Một nhiễu băng thông có mật độ phổ công suất $G(\\omega) = \\frac{G_0}{1 + (\\omega / \\omega_c)^2}$ với tần số cắt $\\omega_c = 1000\\text{ rad/s}$. Hãy tính bề rộng phổ công suất tương đương $\\Delta\\omega$.',
       hint: 'Dùng $\\int_0^\\infty \\frac{dx}{1+x^2} = \\frac{\\pi}{2}$ và chia cho cực đại $G(\\omega_0) = G(0) = G_0$.',
       checkPrompt: 'Nhập giá trị $\\Delta\\omega$ theo đơn vị `rad/s` (làm tròn 2 chữ số thập phân):',
       expectedShortAnswer: '1570.80',
@@ -259,7 +259,7 @@ export const chapter4: ChapterContent = {
     },
     {
       id: 'ch4-ex-8',
-      title: 'Biến đổi Hilbert của tích phân Fourier (Câu 24 Đề thi mẫu)',
+      title: 'Biến đổi Hilbert của tích phân Fourier',
       topic: 'Biến đổi Hilbert',
       difficulty: 'Cơ bản',
       prompt:
@@ -296,7 +296,7 @@ export const chapter4: ChapterContent = {
       topic: 'Hình học tín hiệu (Kachennhicov)',
       difficulty: 'Trung bình',
       prompt:
-        'Một tín hiệu có tần số cắt $f_c = 2500\\text{ Hz}$, thời gian quan sát $T = 0.01\\text{ s}$ và công suất trung bình $P = 2\\text{ W}$. Hãy tính: (a) Đáy tín hiệu $B$ và số điểm mẫu $n$; (b) Năng lượng $E$ và chuẩn véc-tơ tín hiệu $\\|\\overrightarrow{x(t)}\\|$ theo công thức (4.37).',
+        'Một tín hiệu có tần số cắt $f_c = 2500\\text{ Hz}$, thời gian quan sát $T = 0.01\\text{ s}$ và công suất trung bình $P = 2\\text{ W}$. Hãy tính: (a) Đáy tín hiệu $B$ và số điểm mẫu $n$; (b) Năng lượng $E$ và chuẩn véc-tơ tín hiệu $\\|\\overrightarrow{x(t)}\\|$.',
       hint: 'Tính $B = f_c T$, $n = 2B$, và $\\|\\overrightarrow{x(t)}\\| = \\sqrt{2BP} = \\sqrt{nP}$.',
       checkPrompt: 'Nhập chuẩn véc-tơ tín hiệu $\\|\\overrightarrow{x(t)}\\| = \\sqrt{2BP}$:',
       expectedShortAnswer: '10',
@@ -317,7 +317,7 @@ export const chapter4: ChapterContent = {
       type: 'mcq',
       topic: 'Biểu diễn hình học tín hiệu',
       prompt:
-        'Theo công thức (4.37), chuẩn của véc-tơ tín hiệu $\\|\\overrightarrow{x(t)}\\|$ biểu diễn theo đáy tín hiệu $B = f_c T$ và công suất trung bình $P$ là:',
+        'Chuẩn của véc-tơ tín hiệu $\\|\\overrightarrow{x(t)}\\|$ biểu diễn theo đáy tín hiệu $B = f_c T$ và công suất trung bình $P$ là:',
       options: ['$\\sqrt{BP}$', '$\\sqrt{2BP}$', '$2BP$', '$\\sqrt{P / (2B)}$'],
       correctIndex: 1,
       explanation:
@@ -437,7 +437,7 @@ export const chapter4: ChapterContent = {
       id: 'ch4-q-9',
       type: 'mcq',
       topic: 'Định lý Parseval',
-      prompt: 'Định lý Parseval (4.6) cho tín hiệu năng lượng $u(t)$ khẳng định điều gì?',
+      prompt: 'Định lý Parseval cho tín hiệu năng lượng $u(t)$ khẳng định điều gì?',
       options: [
         '$\\int_{-\\infty}^{\\infty} u^2(t)\\,dt = \\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty} |U(\\omega)|^2\\,d\\omega$',
         '$\\int_{-\\infty}^{\\infty} u(t)\\,dt = \\int_{-\\infty}^{\\infty} U(\\omega)\\,d\\omega$',
@@ -533,7 +533,7 @@ export const chapter4: ChapterContent = {
       id: 'ch4-q-15',
       type: 'mcq',
       topic: 'Bề rộng phổ công suất',
-      prompt: 'Bề rộng phổ công suất $\\Delta\\omega$ theo công thức (4.22) được định nghĩa là:',
+      prompt: 'Bề rộng phổ công suất $\\Delta\\omega$ của tín hiệu ngẫu nhiên dừng được định nghĩa là:',
       options: [
         '$\\Delta\\omega = G(\\omega_0) \\cdot \\int_0^{\\infty} G(\\omega)\\,d\\omega$',
         '$\\Delta\\omega = \\frac{\\int_0^{\\infty} G(\\omega)\\,d\\omega}{G(\\omega_0)}$',

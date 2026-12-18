@@ -182,7 +182,7 @@ export const chapter3: ChapterContent = {
       topic: 'Tính Prefix',
       difficulty: 'Cơ bản',
       prompt:
-        'Thực hành 2 câu dạng đề thi mẫu: (a) Tìm Prefix của từ mã `1001011`. (b) Trong hai bộ mã $V_1 = \\{0, 100, 101, 110, 1110, 1111\\}$ và $V_2 = \\{1, 00, 010, 0110, 0111\\}$ và $V_3 = \\{0, 11, 101, 1000, 1001\\}$ và $V_4 = \\{0, 100, 011, 110, 1110, 1111\\}$, bộ mã nào **KHÔNG** dùng được để mã hóa cho nguồn rời rạc trên kênh không nhiễu?',
+        'Cho bộ mã nguồn và từ mã sau: (a) Tìm Prefix của từ mã `1001011`. (b) Trong các bộ mã $V_1 = \\{0, 100, 101, 110, 1110, 1111\\}$, $V_2 = \\{1, 00, 010, 0110, 0111\\}$, $V_3 = \\{0, 11, 101, 1000, 1001\\}$ và $V_4 = \\{0, 100, 011, 110, 1110, 1111\\}$, bộ mã nào **KHÔNG** dùng được để mã hóa cho nguồn rời rạc trên kênh không nhiễu?',
       hint: 'Prefix là phần còn lại khi bỏ ký hiệu cuối; bộ mã hợp lệ phải không có từ mã nào làm phần đầu của từ mã khác.',
       checkPrompt: 'Nhập Prefix của từ mã `1001011`:',
       expectedShortAnswer: '100101',
@@ -201,7 +201,7 @@ export const chapter3: ChapterContent = {
       topic: 'Khoảng cách Hamming & d_0',
       difficulty: 'Cơ bản',
       prompt:
-        'Cho bộ mã đều gồm 4 từ mã: $v_1 = 000000$, $v_2 = 111000$, $v_3 = 001110$, $v_4 = 110110$. Hãy tính: (a) Khoảng cách giữa $\\alpha_i^8 = 01011101$ và $\\alpha_j^8 = 10010010$ (`dethimau.pdf` Câu 14); (b) Trọng số từng từ mã và khoảng cách cực tiểu $d_0$ của bộ mã $\{v_1..v_4\}$; (c) Bộ mã này phát hiện tối đa bao nhiêu lỗi ($\delta$) và sửa tối đa bao nhiêu lỗi ($t$)?',
+        'Cho bộ mã đều gồm 4 từ mã: $v_1 = 000000$, $v_2 = 111000$, $v_3 = 001110$, $v_4 = 110110$. Hãy tính: (a) Khoảng cách Hamming giữa hai từ mã $\\alpha_i^8 = 01011101$ và $\\alpha_j^8 = 10010010$; (b) Trọng số từng từ mã và khoảng cách cực tiểu $d_0$ của bộ mã $\\{v_1..v_4\\}$; (c) Bộ mã này phát hiện tối đa bao nhiêu lỗi ($\\delta$) và sửa tối đa bao nhiêu lỗi ($t$)?',
       hint: 'Cộng mod 2 từng vị trí để đếm số bit khác nhau; áp dụng $d_0 \\ge \\delta + 1$ và $d_0 \\ge 2t + 1$.',
       checkPrompt: 'Nhập khoảng cách Hamming giữa `01011101` và `10010010`:',
       expectedShortAnswer: '6',
@@ -220,7 +220,7 @@ export const chapter3: ChapterContent = {
       topic: 'Giới hạn Gilbert & Hamming',
       difficulty: 'Trung bình',
       prompt:
-        'Một nguồn gồm $s = 16$ tin ($k = 4$ bit mang tin) cần mã hóa bằng bộ mã khối đều $(n, 4)$ có khả năng **sửa mọi sai đơn** ($t = 1$, $d_0 = 3$). (a) Dùng **giới hạn Hamming** (3.7) tìm số bit kiểm tra $r$ tối thiểu và độ dài $n$ nhỏ nhất. (b) Với $n = 7, d_0 = 3$, kiểm tra cận dưới số từ mã $N$ theo **giới hạn Gilbert** (3.6).',
+        'Một nguồn gồm $s = 16$ tin ($k = 4$ bit mang tin) cần mã hóa bằng bộ mã khối đều $(n, 4)$ có khả năng **sửa mọi sai đơn** ($t = 1$, $d_0 = 3$). (a) Dùng **giới hạn Hamming** tìm số bit kiểm tra $r$ tối thiểu và độ dài $n$ nhỏ nhất. (b) Với $n = 7, d_0 = 3$, kiểm tra cận dưới số từ mã $N$ theo **giới hạn Gilbert**.',
       hint: 'Giới hạn Hamming sửa sai đơn: $2^r \\ge 1 + n = 1 + k + r$. Giới hạn Gilbert: $N \\ge 2^n / (C_n^0 + C_n^1 + C_n^2)$.',
       checkPrompt: 'Với $k = 4$, số bit kiểm tra $r$ tối thiểu theo giới hạn Hamming để sửa 1 lỗi là bao nhiêu?',
       expectedShortAnswer: '3',
@@ -261,7 +261,7 @@ export const chapter3: ChapterContent = {
       topic: 'Mã Cyclic — Đa thức & Ma trận G',
       difficulty: 'Trung bình',
       prompt:
-        'Cho mã Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$ theo quy ước $a_0$ bên trái (`dethimau.pdf` Câu 11 & 17). (a) Biểu diễn từ mã `11010` sang đa thức. (b) Lập ma trận sinh $G_{(7,3)}$ và xác định từ mã $u \\cdot G_{(7,3)}$ ứng với tổ hợp tin $u = 110$.',
+        'Cho mã Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$ (quy ước $a_0$ bên trái). (a) Biểu diễn từ mã `11010` sang đa thức. (b) Lập ma trận sinh $G_{(7,3)}$ và xác định từ mã $u \\cdot G_{(7,3)}$ ứng với tổ hợp tin $u = 110$.',
       hint: 'Hàng $j$ ($j=0,1,2$) của $G$ là $x^j g(x)$ viết từ trái sang phải $(a_0, a_1, \\dots, a_6)$; nhân $x$ dịch vòng phải 1 bit.',
       checkPrompt: 'Nhập từ mã 7 bit kết quả $u \\cdot G_{(7,3)}$ khi $u = 110$:',
       expectedShortAnswer: '1110010',
@@ -281,7 +281,7 @@ export const chapter3: ChapterContent = {
       topic: 'Mã Cyclic — Mã hệ thống (7,3)',
       difficulty: 'Vận dụng',
       prompt:
-        'Cho bộ mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$ (quy ước $a_0$ bên trái). Hãy tìm từ mã hệ thống ứng với tổ hợp các dấu mang tin $a_i = 010$ (`dethimau.pdf` Câu 20).',
+        'Cho bộ mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$ (quy ước $a_0$ bên trái). Hãy tìm từ mã hệ thống ứng với tổ hợp các dấu mang tin $a_i = 010$.',
       hint: 'Ở đây $r = 7 - 3 = 4$. Tính $x^4 a_i(x)$, chia lấy dư cho $g(x)$ để tìm 4 bit kiểm tra $r(x)$ xếp bên trái.',
       checkPrompt: 'Nhập từ mã 7 bit hệ thống cho tổ hợp tin `010`:',
       expectedShortAnswer: '1110010',
@@ -298,11 +298,11 @@ export const chapter3: ChapterContent = {
     },
     {
       id: 'ch3-ex-9',
-      title: 'Giải bài tập Slide tr.39: Giải mã Cyclic (7,4) cho β1, β2, β3',
+      title: 'Giải mã Cyclic (7,4) bằng thuật toán chia dịch vòng',
       topic: 'Mã Cyclic — Giải mã chia dịch vòng',
       difficulty: 'Vận dụng',
       prompt:
-        'Giải trọn vẹn **bài tập ví dụ chưa có lời giải tại `Chương 3.pdf` tr.39**: Bộ mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$ (sửa 1 lỗi $t=1$, quy ước $a_0$ bên trái). Dùng thuật toán chia dịch vòng tìm từ mã đúng và véc-tơ sai khi thu được: $\\beta_1 = 1011110$, $\\beta_2 = 1001010$, $\\beta_3 = 1001100$.',
+        'Cho bộ mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$ (sửa $t = 1$ lỗi, quy ước $a_0$ bên trái). Dùng thuật toán chia dịch vòng tìm từ mã đúng và véc-tơ sai khi phía thu nhận được các tổ hợp: $\\beta_1 = 1011110$, $\\beta_2 = 1001010$, $\\beta_3 = 1001100$.',
       hint: 'Đổi mỗi $\\beta$ sang đa thức ($a_0$ bên trái), chia cho $g(x)=x^3+x^2+1$. Nếu trọng số dư $W[r(x)] > 1$, dịch vòng sang phải (nhân $x \\bmod (x^7+1)$) cho đến khi $W[r(x)] \\le 1$.',
       checkPrompt: 'Cả 3 tổ hợp $\\beta_1, \\beta_2, \\beta_3$ đều khôi phục về cùng một từ mã đúng 7 bit nào?',
       expectedShortAnswer: '1001110',
@@ -316,11 +316,11 @@ export const chapter3: ChapterContent = {
     },
     {
       id: 'ch3-ex-10',
-      title: 'Giải mã Cyclic (7,4) tìm véc-tơ sai và từ mã đúng theo Đề mẫu',
-      topic: 'Mã Cyclic — Đề thi mẫu Câu 1 & 10',
+      title: 'Giải mã Cyclic (7,4) tìm véc-tơ sai và từ mã đúng',
+      topic: 'Mã Cyclic — Giải mã',
       difficulty: 'Vận dụng',
       prompt:
-        'Sử dụng mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$ ($t=1$, $a_0$ bên trái): (a) Tìm véc-tơ sai khi thu được `1100101` (`dethimau.pdf` Câu 1). (b) Tìm tổ hợp mã đúng khi thu được `0110110` (`dethimau.pdf` Câu 10).',
+        'Sử dụng mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$ ($t=1$, $a_0$ bên trái): (a) Tìm véc-tơ sai khi thu được `1100101`. (b) Tìm tổ hợp mã đúng khi thu được `0110110`.',
       hint: 'Chia đa thức nhận được cho $g(x) = x^3 + x^2 + 1$; cả hai câu này đều có trọng số dư $W[r(x)] = 1$ ngay ở bước 1 ($m=0$).',
       checkPrompt: 'Nhập véc-tơ sai 7 bit của câu (a) khi thu được `1100101`:',
       expectedShortAnswer: '0100000',
@@ -336,10 +336,10 @@ export const chapter3: ChapterContent = {
     {
       id: 'ch3-ex-11',
       title: 'Giải mã Cyclic (7,4) với g(x) = 1 + x + x^3 cho 1010010 và 1110110',
-      topic: 'Mã Cyclic — Đề thi giữa kỳ',
+      topic: 'Mã Cyclic — Giải mã',
       difficulty: 'Vận dụng',
       prompt:
-        'Với mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x + x^3$ ($t=1$, $a_0$ bên trái): (a) Tìm từ mã đúng khi thu được `1010010` (`CÂU HỎI ÔN TẬP 2023,2024.docx` & `giữa kì 2024`). (b) Giải tiếp bài tập còn dang dở trong `C2 CSLTM.docx` dòng 320: thu được $\\beta_1 = 1110110$.',
+        'Với mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x + x^3$ ($t=1$, $a_0$ bên trái): (a) Tìm từ mã phát đúng khi phía thu nhận được `1010010`. (b) Dùng thuật toán chia dịch vòng giải mã tổ hợp thu được $\\beta_1 = 1110110$.',
       hint: 'Với `1010010`, chia ngay cho $g(x)$; với `1110110`, cần dịch vòng phải 3 lần để $W[r(x)] = 1$.',
       checkPrompt: 'Nhập từ mã đúng 7 bit của câu (a) khi thu được `1010010`:',
       expectedShortAnswer: '1110010',
@@ -357,7 +357,7 @@ export const chapter3: ChapterContent = {
       type: 'mcq',
       topic: 'Đa thức mã Cyclic',
       prompt:
-        'Theo quy ước của giáo trình ($a_0$ bên trái), tổ hợp mã $\\alpha_i^5 = 11010$ tương ứng với đa thức nào sau đây?',
+        'Theo quy ước $a_0$ bên trái, tổ hợp mã $\\alpha_i^5 = 11010$ tương ứng với đa thức nào sau đây?',
       options: ['$1 + x + x^3$', '$x + x^3 + x^4$', '$1 + x^2 + x^4$', '$1 + x + x^2 + x^3$'],
       correctIndex: 0,
       explanation:
@@ -541,7 +541,7 @@ export const chapter3: ChapterContent = {
     {
       id: 'ch3-q-15',
       type: 'mcq',
-      topic: 'Bài tập tr.39 — Chương 3.pdf',
+      topic: 'Giải mã Cyclic (7,4)',
       prompt:
         'Mã Cyclic $(7,4)$ có $g(x) = 1 + x^2 + x^3$ ($a_0$ bên trái). Khi thu được $\\beta_2 = 1001010$ trên kênh nhiễu, từ mã đúng khôi phục được là:',
       options: ['`1001110`', '`1001011`', '`1011110`', '`0001010`'],

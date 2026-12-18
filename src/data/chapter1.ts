@@ -140,7 +140,7 @@ export const chapter1: ChapterContent = {
       topic: 'Máy phát và Phép biến đổi',
       difficulty: 'Cơ bản',
       prompt:
-        'Trong mô hình hệ thống thông tin 5 khối (`Chương 1.pdf` tr.14), một kỹ sư đề xuất ánh xạ hai tin khác nhau $a_1 \\neq a_2$ vào cùng một dạng tín hiệu $s(t)$ ở máy phát để tiết kiệm số dạng sóng phát trên kênh. Đề xuất này vi phạm điều kiện bắt buộc nào của máy phát và dẫn đến hậu quả gì?',
+        'Trong mô hình hệ thống thông tin 5 khối, một kỹ sư đề xuất ánh xạ hai tin khác nhau $a_1 \\neq a_2$ vào cùng một dạng tín hiệu $s(t)$ ở máy phát để tiết kiệm số dạng sóng phát trên kênh. Đề xuất này vi phạm điều kiện bắt buộc nào của máy phát và dẫn đến hậu quả gì?',
       hint: 'Xem lại yêu cầu của phép biến đổi tin thành tín hiệu tại khối Máy phát (`Chương 1.pdf` tr.14) và nhiệm vụ khôi phục tin của Máy thu (tr.16).',
       checkPrompt: 'Tính chất bắt buộc của phép biến đổi tin $\\leftrightarrow$ tín hiệu tại máy phát là gì?',
       expectedShortAnswer: 'đơn trị hai chiều',
@@ -213,7 +213,7 @@ export const chapter1: ChapterContent = {
       topic: 'Nhiễu trong truyền tin',
       difficulty: 'Trung bình',
       prompt:
-        'Một tuyến liên lạc sóng ngắn (HF) chịu đồng thời 4 tác nhân nhiễu: (1) Tạp âm nhiệt có mật độ phổ công suất trải đều trên toàn băng tần; (2) Tia sét khí quyển phát sinh xung điện ngắn rời rạc cộng vào tín hiệu thu; (3) Sóng phản xạ từ tầng điện ly và dãy núi làm suy giảm đa đường nhân với tín hiệu $u(t) = \\mu(t)s(t) + n(t)$; (4) Đài phát gây nhiễu có chủ đích của đối phương. Hãy phân loại 4 tác nhân này theo đầy đủ **5 cách phân loại nhiễu** trong giáo trình.',
+        'Một tuyến liên lạc sóng ngắn (HF) chịu đồng thời 4 tác nhân nhiễu: (1) Tạp âm nhiệt có mật độ phổ công suất trải đều trên toàn băng tần; (2) Tia sét khí quyển phát sinh xung điện ngắn rời rạc cộng vào tín hiệu thu; (3) Sóng phản xạ từ tầng điện ly và dãy núi làm suy giảm đa đường nhân với tín hiệu $u(t) = \\mu(t)s(t) + n(t)$; (4) Đài phát gây nhiễu có chủ đích của đối phương. Hãy phân loại 4 tác nhân này theo đầy đủ **5 tiêu chí phân loại nhiễu**.',
       hint: '5 tiêu chí gồm: bề rộng phổ, quy luật biến thiên thời gian, phương thức tác động, cách bức xạ và nguồn gốc phát sinh (`Câu hỏi lý thuyết CSLTTT.docx` Câu 2; `Chương 4.pdf` tr.14).',
       steps: [
         '**Tiêu chí 1 — Theo bề rộng phổ:** (1) là **nhiễu dải rộng (tạp âm trắng)**; nhiễu chỉ chiếm băng hẹp quanh sóng mang gọi là **nhiễu dải hẹp (tạp âm màu)**.',
@@ -232,7 +232,7 @@ export const chapter1: ChapterContent = {
       topic: 'Chỉ tiêu chất lượng HTTT',
       difficulty: 'Trung bình',
       prompt:
-        'Một mạng truyền số liệu phục vụ hội nghị truyền hình nội bộ có băng thông lớn cho phép truyền đồng thời 40 luồng HD với chi phí thuê kênh rẻ. Tuy nhiên, gói tin không được mã mật nên bị nghe lén, đôi lúc bị chèn gói giả mạo và tỷ lệ lỗi bit tăng lên $\\text{BER} = 10^{-2}$ gây vỡ hình. Hãy phân tích xem hệ thống đạt và vi phạm những chỉ tiêu chất lượng nào (`Chương 1.pdf` tr.18) và chỉ rõ từng thuộc tính của **Tính an toàn** bị ảnh hưởng.',
+        'Một mạng truyền số liệu phục vụ hội nghị truyền hình nội bộ có băng thông lớn cho phép truyền đồng thời 40 luồng HD với chi phí thuê kênh rẻ. Tuy nhiên, gói tin không được mã mật nên bị nghe lén, đôi lúc bị chèn gói giả mạo và tỷ lệ lỗi bit tăng lên $\\text{BER} = 10^{-2}$ gây vỡ hình. Hãy phân tích xem hệ thống đạt và vi phạm những chỉ tiêu chất lượng nào, đồng thời chỉ rõ từng thuộc tính của **Tính an toàn** bị ảnh hưởng.',
       hint: 'Đối chiếu 4 chỉ tiêu: Hữu hiệu, Kinh tế, Độ tin cậy, Tính an toàn (Bí mật, Xác thực, Toàn vẹn, Khả dụng/Nhanh chóng & QoS).',
       steps: [
         '**1. Chỉ tiêu đạt được — Tính hữu hiệu:** truyền tốc độ cao và đồng thời nhiều luồng tin (40 luồng HD).',
@@ -250,7 +250,7 @@ export const chapter1: ChapterContent = {
       topic: 'Sơ đồ khối HTTT số',
       difficulty: 'Vận dụng',
       prompt:
-        'Một tuyến thông tin vệ tinh số cần thực hiện 5 công đoạn ở phía phát: (1) Lượng tử hóa và định dạng khung dữ liệu (`Format`); (2) Nén dữ liệu theo thuật toán Huffman (`Source Encode`); (3) Mã hóa bảo mật bằng khóa bí mật (`Encrypt`); (4) Thêm bit kiểm tra Cyclic (`Channel Encode`); (5) Điều chế QPSK và trải phổ chuỗi trực tiếp DS (`Modulate + Spread`). Hãy sắp xếp đúng thứ tự theo sơ đồ 10 khối (`Chương 1.pdf` tr.19) và giải thích vai trò phối hợp của khối **Đồng bộ** cùng lý do thứ tự `Source Encode` $\\to$ `Encrypt` $\\to$ `Channel Encode`.',
+        'Một tuyến thông tin vệ tinh số cần thực hiện 5 công đoạn ở phía phát: (1) Lượng tử hóa và định dạng khung dữ liệu (`Format`); (2) Nén dữ liệu theo thuật toán Huffman (`Source Encode`); (3) Mã hóa bảo mật bằng khóa bí mật (`Encrypt`); (4) Thêm bit kiểm tra Cyclic (`Channel Encode`); (5) Điều chế QPSK và trải phổ chuỗi trực tiếp DS (`Modulate + Spread`). Hãy sắp xếp đúng thứ tự xử lý từ đầu vào đến khi phát và giải thích vai trò phối hợp của khối **Đồng bộ** cùng lý do thứ tự `Source Encode` $\\to$ `Encrypt` $\\to$ `Channel Encode`.',
       hint: 'Kiểm tra thứ tự từ trái sang phải trên hàng phát của sơ đồ `Chương 1.pdf` tr.19.',
       checkPrompt: 'Viết chuỗi 5 chữ số thứ tự đúng từ trái sang phải ở phía phát (ví dụ: `54321`):',
       expectedShortAnswer: '12345',
@@ -271,7 +271,7 @@ export const chapter1: ChapterContent = {
       topic: 'Xu hướng thiết bị đầu cuối',
       difficulty: 'Cơ bản',
       prompt:
-        'Trạm điện báo/thoại cố định thế hệ cũ chỉ truyền tín hiệu tương tự một chiều tại một thời điểm trên một kênh đơn, băng hẹp, ngoại tuyến và không thích nghi. Hãy chuyển đổi toàn bộ các đặc tính của thiết bị cũ sang 8 đặc tính thiết bị mới theo bảng xu hướng phát triển thiết bị đầu cuối (`Chương 1.pdf` tr.22) và bổ sung các đặc tính xuất hiện trong đề thi (`Đề thi 22.jpg`, LMS Câu 27).',
+        'Trạm điện báo/thoại cố định thế hệ cũ chỉ truyền tín hiệu tương tự một chiều tại một thời điểm trên một kênh đơn, băng hẹp, ngoại tuyến và không thích nghi. Hãy chuyển đổi toàn bộ các đặc tính của thiết bị cũ sang các đặc tính thiết bị đầu cuối hiện đại tương ứng.',
       hint: 'Nhớ 8 cặp đối ngẫu trên `Chương 1.pdf` tr.22 (`Analog/Digital`, `Narrowband/Broadband`, `Simplex/Duplex`...).',
       steps: [
         '1. **Analog $\\to$ Digital:** xử lý và truyền dẫn ở miền số.',
@@ -293,7 +293,7 @@ export const chapter1: ChapterContent = {
       topic: 'Kỹ thuật biến đổi trong HTTT số',
       difficulty: 'Trung bình',
       prompt:
-        'Trong một hệ thống thông tin số (`Chương 1.pdf` tr.20), xét 3 dạng sóng điều chế: (i) $s_1(t) = A(t)\\sin(2\\pi f_0 t + \\varphi_0)$; (ii) $s_2(t) = A_0\\sin(2\\pi f(t) t + \\varphi_0)$; (iii) $s_3(t) = A_0\\sin(2\\pi f_0 t + \\varphi(t))$. Hãy gọi tên từng phương pháp điều chế tương ứng và cho biết các cặp `FDM/FDMA`, `TDM/TDMA`, `CDMA`, `SDMA` phân chia tài nguyên theo tiêu chí nào?',
+        'Trong một hệ thống thông tin số, xét 3 dạng sóng điều chế: (i) $s_1(t) = A(t)\\sin(2\\pi f_0 t + \\varphi_0)$; (ii) $s_2(t) = A_0\\sin(2\\pi f(t) t + \\varphi_0)$; (iii) $s_3(t) = A_0\\sin(2\\pi f_0 t + \\varphi(t))$. Hãy gọi tên từng phương pháp điều chế tương ứng và cho biết các cặp `FDM/FDMA`, `TDM/TDMA`, `CDMA`, `SDMA` phân chia tài nguyên theo tiêu chí nào?',
       hint: 'Quan sát đại lượng nào phụ thuộc thời gian $t$ ($A(t)$, $f(t)$ hay $\\varphi(t)$) và đối chiếu mục 1.2.6 (`Chương 1.pdf` tr.20).',
       checkPrompt:
         'Dạng sóng $s_2(t) = A_0\\sin(2\\pi f(t) t + \\varphi_0)$ thuộc phương pháp điều chế viết tắt 3 chữ cái nào?',
@@ -357,7 +357,7 @@ export const chapter1: ChapterContent = {
       type: 'mcq',
       topic: 'Vị trí và nhiệm vụ môn học',
       prompt:
-        'Theo cây phân nhánh trong `Chương 1.pdf` tr.5, môn **Cơ sở lý thuyết truyền tin** được hình thành từ sự kết hợp trực tiếp của hai nhánh nào?',
+        'Môn **Cơ sở lý thuyết truyền tin** được hình thành từ sự kết hợp trực tiếp của hai nhánh nào?',
       options: [
         'Lý thuyết thông tin ngữ nghĩa và Liên lạc phi điện',
         'LTTT toán học (phi xác suất) và Liên lạc phi điện',
@@ -374,7 +374,7 @@ export const chapter1: ChapterContent = {
       type: 'mcq',
       topic: 'Thông tin và Lượng thông tin',
       prompt:
-        'Theo bài kiểm tra chính thức (`Đáp án lớp thầy Đoàn.pdf` Câu 2), phát biểu nào sau đây trả lời đúng câu hỏi "Thông tin là gì?"?',
+        'Phát biểu nào sau đây trả lời đúng câu hỏi "Thông tin là gì?"?',
       options: [
         'Được xác định bằng độ bất định trước khi nhận tin trừ độ bất định sau khi nhận tin',
         'Được xác định theo biểu thức $I(x) = k\\ln p(x)$',
@@ -595,7 +595,7 @@ export const chapter1: ChapterContent = {
       type: 'mcq',
       topic: 'Chỉ tiêu an toàn',
       prompt:
-        'Theo giáo trình và ngân hàng đề thi, chỉ tiêu **tính an toàn** của một hệ thống truyền tin thể hiện dưới các tiêu chí nào sau đây?',
+        'Chỉ tiêu **tính an toàn** của một hệ thống truyền tin thể hiện dưới các tiêu chí nào sau đây?',
       options: [
         'Nhanh chóng, bí mật, xác thực, an toàn (gồm toàn vẹn và khả dụng)',
         'Chỉ cần độ tin cậy và tốc độ truyền cao',
@@ -645,7 +645,7 @@ export const chapter1: ChapterContent = {
       type: 'mcq',
       topic: 'HTTT số — Mã hóa & Đồng bộ',
       prompt:
-        'Trong sơ đồ hệ thống thông tin số 10 khối (`Chương 1.pdf` tr.19), vai trò của **Mã hóa kênh** (`Channel Encode`) là gì?',
+        'Trong sơ đồ hệ thống thông tin số, vai trò của khối **Mã hóa kênh** (`Channel Encode`) là gì?',
       options: [
         'Nén dữ liệu để loại bỏ độ dư thống kê',
         'Che giấu nội dung bản tin nếu không có khóa mật mã',
@@ -662,7 +662,7 @@ export const chapter1: ChapterContent = {
       type: 'mcq',
       topic: 'Xu hướng thiết bị đầu cuối',
       prompt:
-        'Một số tính năng tiêu biểu trong xu hướng phát triển của thiết bị đầu cuối (`Chương 1.pdf` tr.22 và `Đề thi 22.jpg`) là gì?',
+        'Một số tính năng tiêu biểu trong xu hướng phát triển của thiết bị đầu cuối là gì?',
       options: [
         'Duplex, Security, Active, Public',
         'Duplex, Security, Active, Privacy',

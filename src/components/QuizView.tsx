@@ -106,7 +106,6 @@ export function QuizView({
                 <span className="chip">
                   {q.type === 'mcq' ? 'Trắc nghiệm' : 'Điền đáp án'}
                 </span>
-                {q.sourceRef && <span className="chip">{q.sourceRef}</span>}
               </div>
             </div>
 

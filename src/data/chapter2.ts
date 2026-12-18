@@ -513,11 +513,11 @@ export const chapter2: ChapterContent = {
     },
     {
       id: 'ch2-ex-12',
-      title: 'Khả năng thông qua kênh Gausse phổ hạn chế và phổ vô hạn (2.29)',
+      title: 'Khả năng thông qua kênh Gausse phổ hạn chế và phổ vô hạn',
       topic: 'Kênh Gausse (Shannon)',
       difficulty: 'Vận dụng',
       prompt:
-        'Một kênh truyền liên tục chịu nhiễu cộng trắng chuẩn Gausse có băng thông hạn chế $F = 3000\\text{ Hz}$, công suất tín hiệu thu $p_s = 0.063\\text{ W}$ và mật độ phổ công suất nhiễu $N_0 = 3\\times 10^{-6}\\text{ W/Hz}$. (a) Tính khả năng thông qua $C\'$ theo công thức Shannon `(2.29)`. (b) Khi mở rộng dải tần $F \\to \\infty$, giới hạn trên của $C\'$ bằng bao nhiêu? (c) Tính mật độ phổ tạp âm nhiệt $N_0 = kT$ tại $T = 300\\text{ K}$ ($k = 1.38\\times 10^{-23}\\text{ J/K}$).',
+        'Một kênh truyền liên tục chịu nhiễu cộng trắng chuẩn Gausse có băng thông hạn chế $F = 3000\\text{ Hz}$, công suất tín hiệu thu $p_s = 0.063\\text{ W}$ và mật độ phổ công suất nhiễu $N_0 = 3\\times 10^{-6}\\text{ W/Hz}$. (a) Tính khả năng thông qua $C\'$ của kênh. (b) Khi mở rộng dải tần $F \\to \\infty$, giới hạn trên của $C\'$ bằng bao nhiêu? (c) Tính mật độ phổ tạp âm nhiệt $N_0 = kT$ tại $T = 300\\text{ K}$ ($k = 1.38\\times 10^{-23}\\text{ J/K}$).',
       hint: 'Áp dụng `(2.29)`: $C\' = F\\log_2\\left(1 + \\frac{p_s}{F N_0}\\right)$ và giới hạn $1.443 \\frac{p_s}{N_0}$.',
       checkPrompt: 'Nhập khả năng thông qua $C\'$ ở câu (a) theo đơn vị `bps`:',
       expectedShortAnswer: '9000',
@@ -536,11 +536,11 @@ export const chapter2: ChapterContent = {
     },
     {
       id: 'ch2-ex-13',
-      title: 'Khả năng thông qua kênh Gausse đối số thời gian rời rạc (2.30)',
+      title: 'Khả năng thông qua kênh Gausse đối số thời gian rời rạc',
       topic: 'Kênh Gausse rời rạc',
       difficulty: 'Cơ bản',
       prompt:
-        'Một kênh truyền tin Gausse không đổi với đối số thời gian rời rạc có tốc độ truyền dấu $V_k = 1000\\text{ dấu/giây}$ và tỷ số công suất tín hiệu trên nhiễu $\\frac{p_s}{p_N} = 15$. Hãy tính khả năng thông qua $C\'$ của kênh theo công thức `(2.30)`. Nếu tăng $V_k$ lên $4000\\text{ dấu/s}$ với $\\frac{p_s}{p_N} = 3$ thì $C\'$ bằng bao nhiêu?',
+        'Một kênh truyền tin Gausse không đổi với đối số thời gian rời rạc có tốc độ truyền dấu $V_k = 1000\\text{ dấu/giây}$ và tỷ số công suất tín hiệu trên nhiễu $\\frac{p_s}{p_N} = 15$. Hãy tính khả năng thông qua $C\'$ của kênh. Nếu tăng $V_k$ lên $4000\\text{ dấu/s}$ với $\\frac{p_s}{p_N} = 3$ thì $C\'$ bằng bao nhiêu?',
       hint: 'Áp dụng `(2.30)`: $C\' = \\frac{1}{2} V_k \\log_2\\left(1 + \\frac{p_s}{p_N}\\right)$.',
       checkPrompt: 'Nhập $C\'$ ban đầu ($V_k = 1000$, $p_s/p_N = 15$) theo đơn vị `bps`:',
       expectedShortAnswer: '2000',
@@ -895,7 +895,7 @@ export const chapter2: ChapterContent = {
     {
       id: 'ch2-q-25',
       type: 'short-answer',
-      topic: 'Kênh Gausse liên tục (2.29)',
+      topic: 'Kênh Gausse liên tục',
       prompt: 'Kênh Gausse liên tục có $F = 2000\\text{ Hz}$ và $\\frac{p_s}{F N_0} = 7$. Tính $C\'$ theo `bps` (chỉ nhập số):',
       acceptedAnswers: ['6000'],
       numericTolerance: 1,
@@ -906,7 +906,7 @@ export const chapter2: ChapterContent = {
     {
       id: 'ch2-q-26',
       type: 'short-answer',
-      topic: 'Kênh Gausse rời rạc (2.30)',
+      topic: 'Kênh Gausse rời rạc',
       prompt: 'Kênh Gausse thời gian rời rạc có $V_k = 4000\\text{ dấu/s}$ và $p_s/p_N = 3$. Tính $C\'$ theo `bps` (chỉ nhập số):',
       acceptedAnswers: ['4000'],
       numericTolerance: 1,
