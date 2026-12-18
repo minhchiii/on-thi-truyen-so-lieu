@@ -12,8 +12,15 @@ body {
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
   overflow-x: clip;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--btn-primary-text);
 }
 
 button,
@@ -143,17 +150,19 @@ code {
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .btn:hover:not(:disabled) {
   background: var(--surface-hover);
+  border-color: var(--border-strong);
 }
 
 .btn:disabled {
-  opacity: 0.6;
+  opacity: 0.55;
   cursor: not-allowed;
 }
 
@@ -170,14 +179,19 @@ code {
 
 .btn-danger {
   background: var(--error-bg);
-  border-color: var(--error-border);
+  border: 1.5px dashed var(--error-border);
   color: var(--error-text);
 }
 
 .btn-success {
-  background: var(--success-bg);
-  border-color: var(--success-border);
-  color: var(--success-text);
+  background: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-success:hover:not(:disabled) {
+  background: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
 }
 
 /* Main two-zone layout */
@@ -223,20 +237,23 @@ code {
   min-height: 44px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
-  background: var(--surface-muted);
+  background: var(--surface);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .chapter-nav-btn:hover {
-  background: var(--surface-hover);
+  background: var(--surface-muted);
+  border-color: var(--border-strong);
 }
 
 .chapter-nav-btn.is-active {
   background: var(--accent-soft);
   border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .chapter-nav-top {
@@ -345,15 +362,16 @@ code {
 }
 
 .tab-badge {
-  font-size: 0.78rem;
-  padding: 0.1rem 0.45rem;
+  font-size: 0.76rem;
+  padding: 0.08rem 0.45rem;
   border-radius: 999px;
-  background: rgba(148, 163, 184, 0.25);
+  background: var(--surface-muted);
+  color: var(--text-muted);
 }
 
 .tab-btn.is-active .tab-badge {
-  background: rgba(255, 255, 255, 0.22);
-  color: #ffffff;
+  background: var(--tab-active-badge-bg);
+  color: var(--btn-primary-text);
 }
 
 /* Cards & Content */
@@ -659,10 +677,11 @@ code {
 }
 
 .final-answer-box {
-  padding: 0.55rem 0.75rem;
+  padding: 0.6rem 0.8rem;
   border-radius: var(--radius-sm);
-  background: var(--success-bg);
+  background: var(--surface);
   border: 1px solid var(--success-border);
+  border-left: 3px solid var(--success-border);
   color: var(--success-text);
   font-weight: 600;
 }
@@ -679,12 +698,13 @@ code {
 .feedback-banner.is-correct {
   background: var(--success-bg);
   border: 1px solid var(--success-border);
+  border-left: 3px solid var(--success-border);
   color: var(--success-text);
 }
 
 .feedback-banner.is-wrong {
   background: var(--error-bg);
-  border: 1px solid var(--error-border);
+  border: 1.5px dashed var(--error-border);
   color: var(--error-text);
 }
 
@@ -693,7 +713,7 @@ code {
   padding: 0.5rem 0.75rem;
   border-radius: var(--radius-sm);
   background: var(--error-bg);
-  border: 1px solid var(--error-border);
+  border: 1.5px dashed var(--error-border);
   color: var(--error-text);
   font-size: 0.88rem;
   font-weight: 600;
@@ -728,30 +748,35 @@ code {
   padding: 0.55rem 0.8rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
-  background: var(--surface-muted);
+  background: var(--surface);
   cursor: pointer;
   display: flex;
   align-items: flex-start;
   gap: 0.5rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .quiz-option-btn:hover:not(:disabled) {
-  background: var(--surface-hover);
+  background: var(--surface-muted);
+  border-color: var(--border-strong);
 }
 
 .quiz-option-btn.is-selected {
   border-color: var(--accent);
   background: var(--accent-soft);
+  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .quiz-option-btn.is-correct {
-  border-color: var(--success-border);
+  border: 1.5px solid var(--success-border);
+  box-shadow: inset 3px 0 0 var(--success-border);
   background: var(--success-bg);
   color: var(--success-text);
+  font-weight: 600;
 }
 
 .quiz-option-btn.is-wrong {
-  border-color: var(--error-border);
+  border: 1.5px dashed var(--error-border);
   background: var(--error-bg);
   color: var(--error-text);
 }

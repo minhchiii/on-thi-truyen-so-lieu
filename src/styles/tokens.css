@@ -1,95 +1,97 @@
 :root {
   color-scheme: light;
 
-  --bg: #f8fafc;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-muted: #f1f5f9;
-  --surface-hover: #e2e8f0;
-  --border: #cbd5e1;
-  --border-strong: #94a3b8;
+  --surface-muted: #f7f7f7;
+  --surface-hover: #eeeeee;
+  --border: #e5e5e5;
+  --border-strong: #171717;
 
-  --text: #0f172a;
-  --text-muted: #475569;
+  --text: #0a0a0a;
+  --text-muted: #525252;
 
-  --accent: #1d4ed8;
-  --accent-soft: #dbeafe;
-  --accent-text: #1e3a8a;
+  --accent: #0a0a0a;
+  --accent-soft: #f2f2f2;
+  --accent-text: #0a0a0a;
 
-  --btn-primary-bg: #1d4ed8;
-  --btn-primary-hover: #1e40af;
+  --btn-primary-bg: #0a0a0a;
+  --btn-primary-hover: #262626;
   --btn-primary-text: #ffffff;
+  --tab-active-badge-bg: rgba(255, 255, 255, 0.2);
 
-  --success-bg: #dcfce7;
-  --success-border: #16a34a;
-  --success-text: #14532d;
+  --success-bg: #f5f5f5;
+  --success-border: #0a0a0a;
+  --success-text: #0a0a0a;
 
-  --error-bg: #fee2e2;
-  --error-border: #dc2626;
-  --error-text: #7f1d1d;
+  --error-bg: #fafafa;
+  --error-border: #525252;
+  --error-text: #0a0a0a;
 
-  --warning-bg: #fef3c7;
-  --warning-border: #d97706;
-  --warning-text: #78350f;
+  --warning-bg: #f7f7f7;
+  --warning-border: #404040;
+  --warning-text: #171717;
 
-  --code-bg: #f1f5f9;
-  --code-text: #0f172a;
+  --code-bg: #f2f2f2;
+  --code-text: #0a0a0a;
 
   --diagram-bg: #ffffff;
-  --diagram-stroke: #334155;
-  --diagram-accent: #1d4ed8;
-  --diagram-accent-2: #0f766e;
-  --diagram-fill-a: rgba(29, 78, 216, 0.14);
-  --diagram-fill-b: rgba(15, 118, 110, 0.14);
-  --diagram-fill-overlap: rgba(109, 40, 217, 0.18);
+  --diagram-stroke: #171717;
+  --diagram-accent: #0a0a0a;
+  --diagram-accent-2: #525252;
+  --diagram-fill-a: rgba(10, 10, 10, 0.05);
+  --diagram-fill-b: rgba(82, 82, 82, 0.08);
+  --diagram-fill-overlap: rgba(10, 10, 10, 0.14);
 
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   --font-mono: 'Cascadia Code', Consolas, 'Courier New', monospace;
 
-  --radius-sm: 6px;
-  --radius-md: 10px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
 }
 
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  --bg: #0f172a;
-  --surface: #1e293b;
-  --surface-muted: #162032;
-  --surface-hover: #334155;
-  --border: #334155;
-  --border-strong: #475569;
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --surface-muted: #171717;
+  --surface-hover: #222222;
+  --border: #262626;
+  --border-strong: #d4d4d4;
 
-  --text: #f1f5f9;
-  --text-muted: #cbd5e1;
+  --text: #fafafa;
+  --text-muted: #a3a3a3;
 
-  --accent: #60a5fa;
-  --accent-soft: rgba(59, 130, 246, 0.18);
-  --accent-text: #93c5fd;
+  --accent: #fafafa;
+  --accent-soft: #1f1f1f;
+  --accent-text: #fafafa;
 
-  --btn-primary-bg: #2563eb;
-  --btn-primary-hover: #1d4ed8;
-  --btn-primary-text: #ffffff;
+  --btn-primary-bg: #fafafa;
+  --btn-primary-hover: #e5e5e5;
+  --btn-primary-text: #0a0a0a;
+  --tab-active-badge-bg: rgba(10, 10, 10, 0.14);
 
-  --success-bg: rgba(22, 163, 74, 0.18);
-  --success-border: #4ade80;
-  --success-text: #bbf7d0;
+  --success-bg: #171717;
+  --success-border: #e5e5e5;
+  --success-text: #fafafa;
 
-  --error-bg: rgba(220, 38, 38, 0.18);
-  --error-border: #f87171;
-  --error-text: #fecaca;
+  --error-bg: #141414;
+  --error-border: #a3a3a3;
+  --error-text: #fafafa;
 
-  --warning-bg: rgba(217, 119, 6, 0.18);
-  --warning-border: #fbbf24;
-  --warning-text: #fde68a;
+  --warning-bg: #171717;
+  --warning-border: #a3a3a3;
+  --warning-text: #e5e5e5;
 
-  --code-bg: #0b1120;
-  --code-text: #e2e8f0;
+  --code-bg: #1c1c1c;
+  --code-text: #fafafa;
 
-  --diagram-bg: #162032;
-  --diagram-stroke: #cbd5e1;
-  --diagram-accent: #60a5fa;
-  --diagram-accent-2: #2dd4bf;
-  --diagram-fill-a: rgba(96, 165, 250, 0.2);
-  --diagram-fill-b: rgba(45, 212, 191, 0.2);
-  --diagram-fill-overlap: rgba(167, 139, 250, 0.26);
+  --diagram-bg: #0f0f0f;
+  --diagram-stroke: #e5e5e5;
+  --diagram-accent: #fafafa;
+  --diagram-accent-2: #a3a3a3;
+  --diagram-fill-a: rgba(250, 250, 250, 0.06);
+  --diagram-fill-b: rgba(163, 163, 163, 0.1);
+  --diagram-fill-overlap: rgba(250, 250, 250, 0.18);
 }
