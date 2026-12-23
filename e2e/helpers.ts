@@ -136,6 +136,11 @@ export async function getDynamicIds(page: Page, prefix: string): Promise<string[
 }
 
 export async function submitQuiz(page: Page, quizId: string): Promise<void> {
+  const explanation = page.getByTestId(`quiz-card-${quizId}`).locator('.quiz-explanation');
+  if ((await explanation.count()) > 0 && (await explanation.first().isVisible())) {
+    return;
+  }
+
   const perQuestionBtn = page.getByTestId(`quiz-submit-${quizId}`);
   if ((await perQuestionBtn.count()) > 0 && (await perQuestionBtn.first().isVisible())) {
     if (await perQuestionBtn.first().isEnabled()) {
@@ -155,17 +160,22 @@ export async function submitQuiz(page: Page, quizId: string): Promise<void> {
 }
 
 export async function submitQuizIds(page: Page, quizIds: string[]): Promise<void> {
-  let clickedPerQuestion = false;
+  let clickedOrAlreadySubmitted = false;
   for (const id of quizIds) {
+    const explanation = page.getByTestId(`quiz-card-${id}`).locator('.quiz-explanation');
+    if ((await explanation.count()) > 0 && (await explanation.first().isVisible())) {
+      clickedOrAlreadySubmitted = true;
+      continue;
+    }
     const perQuestionBtn = page.getByTestId(`quiz-submit-${id}`);
     if ((await perQuestionBtn.count()) > 0 && (await perQuestionBtn.first().isVisible())) {
       if (await perQuestionBtn.first().isEnabled()) {
         await perQuestionBtn.first().click();
       }
-      clickedPerQuestion = true;
+      clickedOrAlreadySubmitted = true;
     }
   }
-  if (!clickedPerQuestion) {
+  if (!clickedOrAlreadySubmitted) {
     const submitAllBtn = page.getByTestId('quiz-submit-all');
     expect(
       (await submitAllBtn.count()) > 0 && (await submitAllBtn.first().isVisible()),

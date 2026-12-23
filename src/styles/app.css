@@ -773,14 +773,13 @@ code {
 }
 
 .quiz-option-tag.is-correct-tag {
-  background: var(--accent);
-  color: var(--btn-primary-text);
+  background: var(--success-border);
+  color: #ffffff;
 }
 
 .quiz-option-tag.is-wrong-tag {
-  border: 1px dashed var(--border-strong);
-  color: var(--text);
-  background: var(--surface);
+  background: var(--error-border);
+  color: #ffffff;
 }
 
 .quiz-option-btn:hover:not(:disabled) {
@@ -803,7 +802,8 @@ code {
 }
 
 .quiz-option-btn.is-wrong {
-  border: 1.5px dashed var(--error-border);
+  border: 1.5px solid var(--error-border);
+  box-shadow: inset 3px 0 0 var(--error-border);
   background: var(--error-bg);
   color: var(--error-text);
 }

@@ -107,6 +107,10 @@ export default function App() {
       quizAnswers: {
         ...prev.quizAnswers,
         [questionId]: optionIndex
+      },
+      quizSubmitted: {
+        ...prev.quizSubmitted,
+        [questionId]: true
       }
     }));
   };

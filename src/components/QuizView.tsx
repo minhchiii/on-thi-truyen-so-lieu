@@ -388,7 +388,7 @@ export function QuizView({
                     </div>
                   )}
 
-                  {!isSubmitted && (
+                  {!isSubmitted && q.type === 'short-answer' && (
                     <div className="action-row">
                       <button
                         type="button"

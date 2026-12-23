@@ -4,6 +4,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import katex from 'katex';
 import { afterEach, describe, expect, it } from 'vitest';
 import { QuizView } from '../components/QuizView';
+import App from '../App';
 import { tokenizeMathText } from '../components/MathText';
 import { CHAPTERS } from '../data';
 import { gradeQuizQuestion } from '../state/storage';
@@ -140,5 +141,22 @@ describe('Full OCR Exam Bank Integrity & KaTeX Validation (Ch 1–Ch 4)', () => 
         }
       }
     }
+  });
+
+  it('auto-grades MCQ immediately on option click without requiring an extra submit button', () => {
+    localStorage.clear();
+    render(createElement(App));
+    fireEvent.click(screen.getByTestId('tab-quiz'));
+
+    const firstMcq = CHAPTERS[0].quizzes.find((q) => q.type === 'mcq')!;
+    expect(screen.queryByTestId(`quiz-submit-${firstMcq.id}`)).not.toBeInTheDocument();
+
+    const wrongIdx = firstMcq.correctIndex === 0 ? 1 : 0;
+    fireEvent.click(screen.getByTestId(`quiz-option-${firstMcq.id}-${wrongIdx}`));
+
+    const card = screen.getByTestId(`quiz-card-${firstMcq.id}`);
+    expect(card).toHaveTextContent('Chưa đúng');
+    expect(card).toHaveTextContent('✗ Bạn chọn');
+    expect(card).toHaveTextContent('✓ Đáp án đúng');
   });
 });
