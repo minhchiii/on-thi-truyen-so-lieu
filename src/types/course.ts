@@ -60,6 +60,7 @@ export interface QuizQuestion {
   explanation: string;
   sourceRef?: string;
   examTags?: string[];
+  sourceKind?: 'exam' | 'slide';
 }
 
 export interface ChapterContent {

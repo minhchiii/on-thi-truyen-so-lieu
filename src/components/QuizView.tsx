@@ -8,6 +8,8 @@ const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 type QuizStatusFilter = 'Tất cả' | 'Chưa làm' | 'Làm sai';
 const STATUS_FILTERS: QuizStatusFilter[] = ['Tất cả', 'Chưa làm', 'Làm sai'];
 
+type QuizSourceKindFilter = 'all' | 'exam' | 'slide';
+
 export interface QuizViewProps {
   chapter: ChapterContent;
   quizAnswers: Record<string, number | string>;
@@ -37,19 +39,37 @@ export function QuizView({
   onRetryChapter
 }: QuizViewProps) {
   const [validationAlerts, setValidationAlerts] = useState<Record<string, boolean>>({});
+  const [sourceKindFilter, setSourceKindFilter] = useState<QuizSourceKindFilter>('all');
   const [selectedExamTag, setSelectedExamTag] = useState<string>('Tất cả');
   const [statusFilter, setStatusFilter] = useState<QuizStatusFilter>('Tất cả');
 
   useEffect(() => {
+    setSourceKindFilter('all');
     setSelectedExamTag('Tất cả');
     setStatusFilter('Tất cả');
     setValidationAlerts({});
   }, [chapter.id]);
 
+  const examTotalCount = useMemo(
+    () => chapter.quizzes.filter((q) => (q.sourceKind ?? 'exam') === 'exam').length,
+    [chapter.quizzes]
+  );
+  const slideTotalCount = chapter.quizzes.length - examTotalCount;
+
+  const kindScopedQuizzes = useMemo(
+    () =>
+      chapter.quizzes.filter((q) => {
+        const kind = q.sourceKind ?? 'exam';
+        if (sourceKindFilter === 'all') return true;
+        return kind === sourceKindFilter;
+      }),
+    [chapter.quizzes, sourceKindFilter]
+  );
+
   const availableExamTags = useMemo(() => {
     const seen = new Set<string>();
     const tags: string[] = [];
-    for (const q of chapter.quizzes) {
+    for (const q of kindScopedQuizzes) {
       for (const t of q.examTags ?? []) {
         if (!seen.has(t)) {
           seen.add(t);
@@ -58,13 +78,17 @@ export function QuizView({
       }
     }
     return tags;
-  }, [chapter.quizzes]);
+  }, [kindScopedQuizzes]);
 
   const filteredEntries = useMemo(
     () =>
       chapter.quizzes
         .map((q, index) => ({ q, index }))
         .filter(({ q }) => {
+          const kind = q.sourceKind ?? 'exam';
+          if (sourceKindFilter !== 'all' && kind !== sourceKindFilter) {
+            return false;
+          }
           if (selectedExamTag !== 'Tất cả') {
             if (!(q.examTags ?? []).includes(selectedExamTag)) {
               return false;
@@ -79,7 +103,16 @@ export function QuizView({
           }
           return true;
         }),
-    [chapter.quizzes, selectedExamTag, statusFilter, quizSubmitted, quizAnswers]
+    [chapter.quizzes, sourceKindFilter, selectedExamTag, statusFilter, quizSubmitted, quizAnswers]
+  );
+
+  const examEntries = useMemo(
+    () => filteredEntries.filter(({ q }) => (q.sourceKind ?? 'exam') === 'exam'),
+    [filteredEntries]
+  );
+  const slideEntries = useMemo(
+    () => filteredEntries.filter(({ q }) => q.sourceKind === 'slide'),
+    [filteredEntries]
   );
 
   const visibleQuestionIds = filteredEntries.map(({ q }) => q.id);
@@ -140,6 +173,47 @@ export function QuizView({
 
       <div className="card quiz-filter-bar" data-testid="quiz-filter-bar">
         <div className="filter-control-group">
+          <div className="filter-group" role="group" aria-label="Lọc theo nguồn câu hỏi">
+            <button
+              type="button"
+              className={sourceKindFilter === 'all' ? 'filter-btn is-active' : 'filter-btn'}
+              data-testid="quiz-kind-filter-all"
+              aria-pressed={sourceKindFilter === 'all'}
+              onClick={() => {
+                setSourceKindFilter('all');
+                setSelectedExamTag('Tất cả');
+              }}
+            >
+              Tất cả ({chapter.quizzes.length})
+            </button>
+            <button
+              type="button"
+              className={sourceKindFilter === 'exam' ? 'filter-btn is-active' : 'filter-btn'}
+              data-testid="quiz-kind-filter-exam"
+              aria-pressed={sourceKindFilter === 'exam'}
+              onClick={() => {
+                setSourceKindFilter('exam');
+                setSelectedExamTag('Tất cả');
+              }}
+            >
+              Đề thi thật ({examTotalCount})
+            </button>
+            <button
+              type="button"
+              className={sourceKindFilter === 'slide' ? 'filter-btn is-active' : 'filter-btn'}
+              data-testid="quiz-kind-filter-slide"
+              aria-pressed={sourceKindFilter === 'slide'}
+              onClick={() => {
+                setSourceKindFilter('slide');
+                setSelectedExamTag('Tất cả');
+              }}
+            >
+              Ôn từ Slide ({slideTotalCount})
+            </button>
+          </div>
+        </div>
+
+        <div className="filter-control-group">
           <label className="filter-label" htmlFor="quiz-exam-select">
             Bộ đề:
           </label>
@@ -150,9 +224,9 @@ export function QuizView({
             value={selectedExamTag}
             onChange={(e) => setSelectedExamTag(e.target.value)}
           >
-            <option value="Tất cả">Tất cả ({chapter.quizzes.length})</option>
+            <option value="Tất cả">Tất cả ({kindScopedQuizzes.length})</option>
             {availableExamTags.map((tag) => {
-              const count = chapter.quizzes.filter((q) => (q.examTags ?? []).includes(tag)).length;
+              const count = kindScopedQuizzes.filter((q) => (q.examTags ?? []).includes(tag)).length;
               return (
                 <option key={tag} value={tag}>
                   {tag} ({count})
@@ -190,6 +264,7 @@ export function QuizView({
             type="button"
             className="btn"
             onClick={() => {
+              setSourceKindFilter('all');
               setSelectedExamTag('Tất cả');
               setStatusFilter('Tất cả');
             }}
@@ -199,132 +274,169 @@ export function QuizView({
         </div>
       )}
 
-      {filteredEntries.map(({ q, index }) => {
-        const isSubmitted = quizSubmitted[q.id] === true;
-        const userAnswer = quizAnswers[q.id];
-        const isCorrect = isSubmitted && gradeQuizQuestion(q, userAnswer);
-        const showAlert = validationAlerts[q.id] === true && !isSubmitted;
+      {[
+        {
+          key: 'exam',
+          title: `Phần 1: Đề thi thật — Nguyên văn (${examEntries.length} câu)`,
+          entries: examEntries,
+          sectionTestId: 'quiz-section-exam'
+        },
+        {
+          key: 'slide',
+          title: `Phần 2: Câu hỏi ôn tập từ Slide & tài liệu Chương ${chapter.number} (${slideEntries.length} câu)`,
+          entries: slideEntries,
+          sectionTestId: 'quiz-section-slide'
+        }
+      ]
+        .filter((group) => group.entries.length > 0)
+        .map((group) => (
+          <section key={group.key} className="view-stack" data-testid={group.sectionTestId}>
+            <div className="quiz-section-divider">{group.title}</div>
+            {group.entries.map(({ q }, localIdx) => {
+              const isSubmitted = quizSubmitted[q.id] === true;
+              const userAnswer = quizAnswers[q.id];
+              const isCorrect = isSubmitted && gradeQuizQuestion(q, userAnswer);
+              const showAlert = validationAlerts[q.id] === true && !isSubmitted;
+              const labelNum = localIdx + 1;
 
-        return (
-          <article key={q.id} className="card" data-testid={`quiz-card-${q.id}`}>
-            <div className="card-meta-row">
-              <h3 className="card-title">Câu {index + 1}</h3>
-              <div className="chip-row">
-                <span className="chip">{q.topic}</span>
-                <span className="chip">
-                  {q.type === 'mcq' ? 'Trắc nghiệm' : 'Điền đáp án'}
-                </span>
-              </div>
-            </div>
+              return (
+                <article key={q.id} className="card" data-testid={`quiz-card-${q.id}`}>
+                  <div className="card-meta-row">
+                    <h3 className="card-title">Câu {labelNum}</h3>
+                    <div className="chip-row">
+                      <span className="chip">{q.topic}</span>
+                      <span className="chip">
+                        {q.type === 'mcq' ? 'Trắc nghiệm' : 'Điền đáp án'}
+                      </span>
+                    </div>
+                  </div>
 
-            <div className="prompt-box">
-              <MathText text={q.prompt} />
-            </div>
+                  <div className="prompt-box">
+                    <MathText text={q.prompt} />
+                  </div>
 
-            {q.type === 'mcq' && q.options && (
-              <div className="quiz-options" role="group" aria-label={`Các lựa chọn cho câu ${index + 1}`}>
-                {q.options.map((opt, optIdx) => {
-                  const isSelected = userAnswer === optIdx;
-                  let cls = 'quiz-option-btn';
-                  if (isSubmitted) {
-                    if (optIdx === q.correctIndex) {
-                      cls += ' is-correct';
-                    } else if (isSelected && optIdx !== q.correctIndex) {
-                      cls += ' is-wrong';
-                    }
-                  } else if (isSelected) {
-                    cls += ' is-selected';
-                  }
-
-                  return (
-                    <button
-                      key={`${q.id}-opt-${optIdx}`}
-                      type="button"
-                      className={cls}
-                      data-testid={`quiz-option-${q.id}-${optIdx}`}
-                      aria-pressed={isSelected}
-                      disabled={isSubmitted}
-                      onClick={() => {
-                        setValidationAlerts((prev) => ({ ...prev, [q.id]: false }));
-                        onSelectMcqOption(q.id, optIdx);
-                      }}
+                  {q.type === 'mcq' && q.options && (
+                    <div
+                      className="quiz-options"
+                      role="group"
+                      aria-label={`Các lựa chọn cho câu ${labelNum}`}
                     >
-                      <span className="quiz-option-letter">
-                        {OPTION_LETTERS[optIdx] ?? `${optIdx + 1}`}.
-                      </span>
-                      <span>
-                        <MathText text={opt} />
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            )}
+                      {q.options.map((opt, optIdx) => {
+                        const isSelected = userAnswer === optIdx;
+                        const isRightOpt = optIdx === q.correctIndex;
+                        let cls = 'quiz-option-btn';
+                        let tagLabel: string | null = null;
+                        let tagCls = 'quiz-option-tag';
+                        if (isSubmitted) {
+                          if (isRightOpt) {
+                            cls += ' is-correct';
+                            tagCls += ' is-correct-tag';
+                            tagLabel = isSelected ? '✓ Bạn chọn · Đúng' : '✓ Đáp án đúng';
+                          } else if (isSelected) {
+                            cls += ' is-wrong';
+                            tagCls += ' is-wrong-tag';
+                            tagLabel = '✗ Bạn chọn';
+                          }
+                        } else if (isSelected) {
+                          cls += ' is-selected';
+                        }
 
-            {q.type === 'short-answer' && (
-              <div className="input-row">
-                <input
-                  type="text"
-                  className="text-input"
-                  data-testid={`quiz-input-${q.id}`}
-                  value={typeof userAnswer === 'string' ? userAnswer : ''}
-                  disabled={isSubmitted}
-                  placeholder="Nhập đáp án (ví dụ: 1001011 hoặc 0.875)"
-                  onChange={(e) => {
-                    if (validationAlerts[q.id]) {
-                      setValidationAlerts((prev) => ({ ...prev, [q.id]: false }));
-                    }
-                    onChangeShortAnswer(q.id, e.target.value);
-                  }}
-                />
-              </div>
-            )}
+                        return (
+                          <button
+                            key={`${q.id}-opt-${optIdx}`}
+                            type="button"
+                            className={cls}
+                            data-testid={`quiz-option-${q.id}-${optIdx}`}
+                            aria-pressed={isSelected}
+                            disabled={isSubmitted}
+                            onClick={() => {
+                              setValidationAlerts((prev) => ({ ...prev, [q.id]: false }));
+                              onSelectMcqOption(q.id, optIdx);
+                            }}
+                          >
+                            <span className="quiz-option-main">
+                              <span className="quiz-option-letter">
+                                {OPTION_LETTERS[optIdx] ?? `${optIdx + 1}`}.
+                              </span>
+                              <span>
+                                <MathText text={opt} />
+                              </span>
+                            </span>
+                            {tagLabel && <span className={tagCls}>{tagLabel}</span>}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
 
-            {!isSubmitted && (
-              <div className="action-row">
-                <button
-                  type="button"
-                  className="btn btn-primary"
-                  data-testid={`quiz-submit-${q.id}`}
-                  onClick={() => handleSubmitSingle(q)}
-                >
-                  Kiểm tra câu này
-                </button>
-              </div>
-            )}
+                  {q.type === 'short-answer' && (
+                    <div className="input-row">
+                      <input
+                        type="text"
+                        className="text-input"
+                        data-testid={`quiz-input-${q.id}`}
+                        value={typeof userAnswer === 'string' ? userAnswer : ''}
+                        disabled={isSubmitted}
+                        placeholder="Nhập đáp án (ví dụ: 1001011 hoặc 0.875)"
+                        onChange={(e) => {
+                          if (validationAlerts[q.id]) {
+                            setValidationAlerts((prev) => ({ ...prev, [q.id]: false }));
+                          }
+                          onChangeShortAnswer(q.id, e.target.value);
+                        }}
+                      />
+                    </div>
+                  )}
 
-            {showAlert && (
-              <div className="alert-banner" role="alert">
-                Vui lòng chọn hoặc nhập đáp án trước khi kiểm tra.
-              </div>
-            )}
+                  {!isSubmitted && (
+                    <div className="action-row">
+                      <button
+                        type="button"
+                        className="btn btn-primary"
+                        data-testid={`quiz-submit-${q.id}`}
+                        onClick={() => handleSubmitSingle(q)}
+                      >
+                        Kiểm tra câu này
+                      </button>
+                    </div>
+                  )}
 
-            {isSubmitted && (
-              <div className="quiz-explanation">
-                <div
-                  className={isCorrect ? 'feedback-banner is-correct' : 'feedback-banner is-wrong'}
-                  style={{ marginTop: 0, marginBottom: '0.5rem' }}
-                >
-                  {isCorrect ? 'Chính xác' : 'Chưa đúng'}
-                  {!isCorrect && q.type === 'short-answer' && q.acceptedAnswers?.[0]
-                    ? ` — Đáp án đúng: ${q.acceptedAnswers[0]}`
-                    : ''}
-                </div>
-                <div>
-                  <strong>Giải thích: </strong>
-                  <MathText text={q.explanation} />
-                </div>
-              </div>
-            )}
+                  {showAlert && (
+                    <div className="alert-banner" role="alert">
+                      Vui lòng chọn hoặc nhập đáp án trước khi kiểm tra.
+                    </div>
+                  )}
 
-            {q.sourceRef && (
-              <div className="source-meta" data-testid={`quiz-source-${q.id}`}>
-                Nguồn: {q.sourceRef}
-              </div>
-            )}
-          </article>
-        );
-      })}
+                  {isSubmitted && (
+                    <div className="quiz-explanation">
+                      <div
+                        className={
+                          isCorrect ? 'feedback-banner is-correct' : 'feedback-banner is-wrong'
+                        }
+                        style={{ marginTop: 0, marginBottom: '0.5rem' }}
+                      >
+                        {isCorrect ? 'Chính xác' : 'Chưa đúng'}
+                        {!isCorrect && q.type === 'short-answer' && q.acceptedAnswers?.[0]
+                          ? ` — Đáp án đúng: ${q.acceptedAnswers[0]}`
+                          : ''}
+                      </div>
+                      <div>
+                        <strong>Giải thích: </strong>
+                        <MathText text={q.explanation} />
+                      </div>
+                    </div>
+                  )}
+
+                  {q.sourceRef && (
+                    <div className="source-meta" data-testid={`quiz-source-${q.id}`}>
+                      Nguồn: {q.sourceRef}
+                    </div>
+                  )}
+                </article>
+              );
+            })}
+          </section>
+        ))}
     </div>
   );
 }

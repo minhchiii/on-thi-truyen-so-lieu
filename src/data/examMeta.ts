@@ -3,6 +3,10 @@ import type { QuizQuestion } from '../types/course';
 export interface ExamQuizMeta {
   sourceRef?: string;
   examTags: string[];
+  sourceKind?: 'exam' | 'slide';
+  prompt?: string;
+  options?: string[];
+  correctIndex?: number;
   explanation?: string;
 }
 

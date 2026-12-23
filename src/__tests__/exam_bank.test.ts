@@ -83,22 +83,62 @@ describe('Full OCR Exam Bank Integrity & KaTeX Validation (Ch 1–Ch 4)', () => 
     );
 
     expect(screen.getByTestId('quiz-filter-bar')).toBeInTheDocument();
+    expect(screen.getByTestId('quiz-section-exam')).toBeInTheDocument();
+    expect(screen.getByTestId('quiz-section-slide')).toBeInTheDocument();
     expect(screen.getByTestId('quiz-filtered-count')).toHaveTextContent(
       `Hiển thị ${ch1.quizzes.length} / ${ch1.quizzes.length} câu`
     );
     expect(screen.getByTestId(`quiz-source-${ch1.quizzes[0].id}`)).toHaveTextContent('Nguồn:');
 
+    // Wrong option badge & correct option badge must both be explicitly labeled
+    expect(screen.getByTestId(`quiz-card-${ch1.quizzes[0].id}`)).toHaveTextContent('✗ Bạn chọn');
+    expect(screen.getByTestId(`quiz-card-${ch1.quizzes[0].id}`)).toHaveTextContent('✓ Đáp án đúng');
+
+    // Source kind filter: Đề thi thật hides Slide section completely
+    fireEvent.click(screen.getByTestId('quiz-kind-filter-exam'));
+    const examCount = ch1.quizzes.filter((q) => q.sourceKind === 'exam').length;
+    expect(screen.getByTestId('quiz-filtered-count')).toHaveTextContent(
+      `Hiển thị ${examCount} / ${ch1.quizzes.length} câu`
+    );
+    expect(screen.queryByTestId('quiz-section-slide')).not.toBeInTheDocument();
+
     const examSelect = screen.getByTestId('quiz-exam-filter') as HTMLSelectElement;
     fireEvent.change(examSelect, { target: { value: 'Đề thi K17' } });
-    const k17Expected = ch1.quizzes.filter((q) => (q.examTags ?? []).includes('Đề thi K17')).length;
+    const k17Expected = ch1.quizzes.filter(
+      (q) => q.sourceKind === 'exam' && (q.examTags ?? []).includes('Đề thi K17')
+    ).length;
     expect(screen.getByTestId('quiz-filtered-count')).toHaveTextContent(
       `Hiển thị ${k17Expected} / ${ch1.quizzes.length} câu`
     );
 
-    fireEvent.change(examSelect, { target: { value: 'Tất cả' } });
+    fireEvent.click(screen.getByTestId('quiz-kind-filter-all'));
     fireEvent.click(screen.getByTestId('quiz-status-filter-Làm sai'));
     expect(screen.getByTestId('quiz-filtered-count')).toHaveTextContent(
       `Hiển thị 1 / ${ch1.quizzes.length} câu`
     );
+  });
+
+  it('keeps slide-review questions cleanly separated from verbatim real exam papers', () => {
+    const ch1 = CHAPTERS[0];
+    const ch1q1 = ch1.quizzes.find((q) => q.id === 'ch1-q-1')!;
+    expect(ch1q1.sourceKind).toBe('slide');
+    expect(ch1q1.sourceRef).not.toContain('dethimau');
+    expect(ch1q1.explanation).not.toContain('dethimau');
+
+    const verbatimQ7 = ch1.quizzes.find(
+      (q) =>
+        q.sourceKind === 'exam' &&
+        q.prompt.includes('Tính chất hàm ý của nguồn tin thể hiện dưới hình thức nào sau đây?')
+    );
+    expect(verbatimQ7).toBeDefined();
+    expect(verbatimQ7?.sourceRef).toContain('Đề thi mẫu — Câu 7');
+
+    for (const ch of CHAPTERS) {
+      for (const q of ch.quizzes) {
+        if (q.sourceKind === 'slide') {
+          expect(q.sourceRef).not.toMatch(/dethimau|Đề thi K17|thầy Đoàn|2021-2022/i);
+        }
+      }
+    }
   });
 });

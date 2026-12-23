@@ -3,168 +3,465 @@ import type { ExamQuizMetaMap } from './examMeta';
 
 export const chapter3ExistingMeta: ExamQuizMetaMap = {
   "ch3-q-1": {
-    "sourceRef": "dethimau.pdf Câu 29",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Đọc các bit từ trái sang phải $(a_0, a_1, a_2, a_3, a_4) = (1, 1, 0, 1, 0)$ ta có $a(x) = 1\\cdot x^0 + 1\\cdot x^1 + 0\\cdot x^2 + 1\\cdot x^3 + 0\\cdot x^4 = 1 + x + x^3$."
   },
   "ch3-q-2": {
-    "sourceRef": "dethimau.pdf Câu 4",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo định nghĩa trong giáo trình và lý thuyết môn học, Prefix của một tổ hợp mã là phần còn lại sau khi bỏ đi ký hiệu cuối cùng: bỏ bit `1` cuối của `1011001` được `101100`."
   },
   "ch3-q-3": {
-    "sourceRef": "dethimau.pdf Câu 1",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Chia $1 + x + x^4 + x^6$ cho $1 + x^2 + x^3$ trên $GF(2)$ được dư $r(x) = x$ ($W=1$), tương ứng véc-tơ sai `0100000`."
   },
   "ch3-q-4": {
-    "sourceRef": "dethimau.pdf Câu 9",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo Chương 3.pdf tr.10 và lý thuyết môn học, mã được phân loại theo cả 3 tiêu chí: độ dư, độ dài từ mã và cơ số của bộ mã."
   },
   "ch3-q-5": {
-    "sourceRef": "dethimau.pdf Câu 10",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Chia $x + x^2 + x^4 + x^5$ cho $1 + x^2 + x^3$ được dư $r(x) = x \\leftrightarrow 0100000$. Cộng mod 2 với `0110110` cho kết quả `0010110`."
   },
   "ch3-q-6": {
-    "sourceRef": "dethimau.pdf Câu 11",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "$u \\cdot G = 1\\cdot(1011100) \\oplus 1\\cdot(0101110) \\oplus 0\\cdot(0010111) = 1110010$."
   },
   "ch3-q-7": {
-    "sourceRef": "dethimau.pdf Câu 14",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Cộng mod 2 từng vị trí: `01011101` $\\oplus$ `10010010` $=$ `11001111`, có đúng 6 bit `1` (khác nhau tại các vị trí 1, 2, 5, 6, 7, 8) nên $d = 6$."
   },
   "ch3-q-8": {
-    "sourceRef": "dethimau.pdf Câu 17",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "$g(x) = 1 + 0x + x^2 + x^3 + x^4 \\leftrightarrow 1011100$. Dịch vòng phải 1 bit được `0101110`, dịch thêm 1 bit được `0010111`."
   },
   "ch3-q-9": {
-    "sourceRef": "dethimau.pdf Câu 20",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "$a_i(x) = x \\implies x^4 a_i(x) = x^5$. Chia $x^5$ cho $g(x)$ dư $r(x) = 1 + x + x^2 \\leftrightarrow 1110$, ghép $f(x) = r(x) + x^4 a_i(x) \\leftrightarrow 1110010$."
   },
   "ch3-q-10": {
-    "sourceRef": "dethimau.pdf Câu 22; Đề thi (37.jpg) — Câu 37",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu",
-      "Đề thi tổng hợp"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "A có `01` là đầu của `011`; C có `001` là đầu của `0010`; D có `01` là đầu của `010`. Chỉ B (`11, 10, 01, 001, 0001, 0000`) thỏa tính Prefix."
   },
   "ch3-q-11": {
-    "sourceRef": "dethimau.pdf Câu 27",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo lý thuyết môn học và Chương 3.pdf tr.22–27, khả năng phát hiện/sửa sai quyết định bởi $d_0$, từ đó ràng buộc số dấu kiểm tra $r$ và số dấu mang tin $k$."
   },
   "ch3-q-12": {
-    "sourceRef": "dethimau.pdf Câu 36",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Vì mọi xác suất đều có dạng $2^{-n_i}$, ta có $L = H(A) = \\frac{1}{2}(1) + \\frac{1}{4}(2) + \\frac{3}{16}(4) + \\frac{1}{32}(5) + \\frac{1}{64}(6) + \\frac{2}{128}(7) = 2,109375 \\approx 2,109$ (Dấu)."
   },
   "ch3-q-13": {
-    "sourceRef": "dethimau.pdf Câu 39",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Trong phương án B, từ mã `0` là phần đầu của từ mã `011` nên vi phạm điều kiện Prefix."
   },
   "ch3-q-14": {
-    "sourceRef": "Chương 3.pdf tr.32–33; Errata dethimau Câu 40",
+    "sourceRef": "Chương 3.pdf tr.32–33",
     "examTags": [
-      "Đề thi mẫu"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Đính chính câu bẫy trong lý thuyết môn học: $g(x)$ là ước của $x^n + 1$ (không phải $x^{n+1}$), luôn có $g_0 = 1$, và bậc $r = n - k$ là số dấu kiểm tra (không phải số dấu mang tin)."
   },
   "ch3-q-15": {
     "sourceRef": "Chương 3.pdf tr.39",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo lời giải bài tập Chương 3.pdf tr.39, dịch phải 3 lần $\\beta_2 = 1001010 \\to 0101001$ chia $g(x)$ dư $1$, sửa bit này và dịch trái 3 lần cho từ mã đúng `1001110` (sai tại $a_4$)."
   },
   "ch3-q-16": {
     "sourceRef": "Chương 3.pdf tr.31",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo Chương 3.pdf tr.31: $x\\cdot(a_0 + a_1 x + \\dots + a_{n-1}x^{n-1}) \\bmod (x^n+1) = a_{n-1} + a_0 x + \\dots + a_{n-2}x^{n-1}$, tức bit đứng đầu nhảy về cuối và cả dãy dịch vòng sang PHẢI 1 bit."
   },
   "ch3-q-17": {
     "sourceRef": "Chương 3.pdf tr.34",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Do $r(x)$ có bậc $\\le r-1$ tương ứng $a_0\\dots a_{r-1}$ (bên trái) và $x^r a_i(x)$ ứng với $a_r\\dots a_{n-1}$ (bên phải), nên $r$ bit kiểm tra ở bên trái và $k$ bit mang tin ở bên phải."
   },
   "ch3-q-18": {
     "sourceRef": "Chương 3.pdf tr.23",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo Định lý 3 (Chương 3.pdf tr.23): $d_0 \\ge \\delta + t + 1 = 3 + 1 + 1 = 5$."
   },
   "ch3-q-19": {
     "sourceRef": "Chương 3.pdf tr.21",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "$N_0 = 2^7 = 128$, số từ mã dùng $N = 2^4 = 16 \\implies$ số tổ hợp mã cấm $N_0 - N = 128 - 16 = 112$."
   },
   "ch3-q-20": {
     "sourceRef": "Chương 3.pdf tr.26",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Theo công thức (3.7) với $T = n$: $2^n \\ge 2^k(1+n) \\iff 2^{n-k} = 2^r \\ge 1 + n$."
   },
   "ch3-q-21": {
     "sourceRef": "Chương 3.pdf tr.13–14",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Khi mọi $p(a_i) = m^{-n_i}$, giới hạn dưới của Định lý Shannon đạt dấu bằng: $L = H(A)/\\log_2 m$ (với $m=2$ là $L = H(A)$)."
   },
   "ch3-q-22": {
     "sourceRef": "Chương 3.pdf tr.15",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Ghép $a_3(0.125)$ (trên `1`) và $a_4(0.125)$ (dưới `0`) $\\to 0.25$; ghép $a_2(0.25)$ (trên `1`) với nút $0.25$ (dưới `0`) $\\to 0.5$; ghép $a_1(0.5)$ (trên `1`) với nút $0.5$ (dưới `0`) $\\to 1.0$. Đọc từ gốc về $a_3$: `0` $\\to$ `0` $\\to$ `1` = `001`."
   },
   "ch3-q-23": {
     "sourceRef": "Chương 3.pdf tr.5",
     "examTags": [
-      "Giáo trình & LMS"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Vì $s = m^n = 2^4 = 16$, theo (3.1) ta có $H(A)_{\\max} = H(V)_{\\max} = 4\\text{ Bit} \\implies D_m = 0$."
   },
   "ch3-q-24": {
-    "sourceRef": "Đề thi K17 Câu 17",
+    "sourceRef": "Ôn tập theo Slide Chương 3.pdf",
     "examTags": [
-      "Đề thi K17"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Các hệ số từ $x^0$ đến $x^5$ là $(a_0, a_1, a_2, a_3, a_4, a_5) = (1, 1, 0, 1, 0, 1) \\to$ `110101`."
   },
   "ch3-q-25": {
-    "sourceRef": "giữa kì 2024/l02 Câu 20; Ôn tập 2023-2024",
+    "sourceRef": "Ôn tập 2023-2024",
     "examTags": [
-      "Giữa kì 2024 L02",
-      "Ôn tập 2023–2024"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "Chia $1 + x^2 + x^5$ cho $1 + x + x^3$ được dư $r(x) = x \\leftrightarrow 0100000$. Cộng mod 2 với `1010010` cho `1110010`."
   },
   "ch3-q-26": {
     "sourceRef": "ôn tập/CÂU HỎI ÔN TẬP 2023,2024.docx Câu 2c",
     "examTags": [
-      "Ôn tập 2023–2024"
-    ]
+      "Ôn từ Slide"
+    ],
+    "sourceKind": "slide",
+    "explanation": "$a_i(x) = 1 + x + x^2 \\implies x^3 a_i(x) = x^3 + x^4 + x^5$. Chia $(x^5 + x^4 + x^3)$ cho $(x^3 + x + 1)$ trên $GF(2)$ được thương $x^2 + x$ và phần dư $r(x) = x \\leftrightarrow 010$. Ghép $r(x) + x^3 a_i(x) = x + x^3 + x^4 + x^5 \\leftrightarrow 0101110$."
   }
 };
 
 export const chapter3ExamQuizzes: QuizQuestion[] = [
   {
     "id": "ch3-exam-1",
+    "type": "short-answer",
+    "topic": "Mã Cyclic (7,4)",
+    "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x^2 + x^3$. Tìm véc tơ sai khi phía thu nhận được tổ hợp mã `1100101`.\nGhi chú: Điền đáp án ở dạng nhị phân. Ví dụ: 0100100",
+    "acceptedAnswers": [
+      "0100000"
+    ],
+    "explanation": "Theo quy ước LSB-first ($a_0$ bên trái): `1100101` $\\leftrightarrow f'(x) = 1 + x + x^4 + x^6$. Chia $f'(x)$ cho $g(x) = 1 + x^2 + x^3$ trên $GF(2)$ được phần dư $s(x) = x$, trùng với dư của $x^1$ khi chia cho $g(x)$ (tức lỗi ở vị trí bit $a_1$, 0-based). Vậy véc tơ sai là `0100000`.",
+    "sourceRef": "Đề thi mẫu — Câu 1",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-2",
+    "type": "mcq",
+    "topic": "Prefix của từ mã",
+    "prompt": "Prefix của từ mã $\\alpha_i^7 = 1011001$ là:",
+    "options": [
+      "101100",
+      "110110",
+      "011011",
+      "011001"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prefix (tiền tố) của một từ mã là phần đầu đứng trước của từ mã đó; với `1011001`, bỏ bit cuối thu được tiền tố độ dài 6 là `101100`.",
+    "sourceRef": "Đề thi mẫu — Câu 4; Đề thi (7.jpg) — Câu 7",
+    "examTags": [
+      "Đề thi mẫu",
+      "Đề thi tổng hợp"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-3",
+    "type": "mcq",
+    "topic": "Phân loại mã",
+    "prompt": "Bạn hãy cho biết các cách có thể để phân loại mã?",
+    "options": [
+      "Phân loại theo độ dư của bộ mã.",
+      "Phân loại theo độ dài từ mã",
+      "Phân loại theo cơ số của bộ mã.",
+      "Tất cả các phương án trên."
+    ],
+    "correctIndex": 3,
+    "explanation": "Các bộ mã có thể được phân loại theo độ dư (không dư / có dư), theo độ dài từ mã (đều / không đều), và theo cơ số của bộ mã (nhị phân / $m$-phân).",
+    "sourceRef": "Đề thi mẫu — Câu 9",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-4",
+    "type": "short-answer",
+    "topic": "Sửa sai Cyclic (7,4)",
+    "prompt": "Cho bộ mã sửa sai Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$. Tìm tổ hợp mã đúng khi phía thu nhận được tổ hợp mã `0110110`.\nGhi chú: Điền đáp án ở dạng nhị phân. Ví dụ: 0100100",
+    "acceptedAnswers": [
+      "0010110"
+    ],
+    "explanation": "Theo quy ước LSB-first: `0110110` $\\leftrightarrow x + x^2 + x^4 + x^5$. Chia cho $g(x) = 1 + x^2 + x^3$ được véc tơ sai `0100000` (lỗi tại bit vị trí $a_{1}$). Cộng mod 2 cho tổ hợp mã đúng `0010110`.",
+    "sourceRef": "Đề thi mẫu — Câu 10",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-5",
+    "type": "short-answer",
+    "topic": "Ma trận sinh mã Cyclic (7,3)",
+    "prompt": "Cho bộ mã Cyclic $(7,3)$ có ma trận sinh như sau:\n$$G = \\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 1 \\end{bmatrix}$$\nXác định từ mã ứng với tổ hợp dấu mang tin `110`.\nGhi chú: Điền đáp án ở dạng số nhị phân. Ví dụ: 0110010",
+    "acceptedAnswers": [
+      "1110010"
+    ],
+    "explanation": "Từ mã $\\mathbf{c} = [1, 1, 0] \\cdot G = \\mathbf{g}_1 \\oplus \\mathbf{g}_2 = 1011100 \\oplus 0101110 = 1110010$.",
+    "sourceRef": "Đề thi mẫu — Câu 11",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-6",
+    "type": "short-answer",
+    "topic": "Khoảng cách Hamming",
+    "prompt": "Cho hai từ mã $\\alpha_i^8 = 01011101$, $\\alpha_j^8 = 10010010$. Hãy cho biết khoảng cách giữa hai từ mã trên.\nGhi chú: Điền đáp án ở dạng số thập phân. Ví dụ: 4",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "explanation": "So sánh từng bit giữa `01011101` và `10010010`: khác nhau ở 6 vị trí (chỉ giống nhau ở bit 3 và bit 4 tính từ trái, 1-based). Vậy $d(\\alpha_i^8, \\alpha_j^8) = 6$.",
+    "sourceRef": "Đề thi mẫu — Câu 14; Đề thi (24.jpg) — Câu 24",
+    "examTags": [
+      "Đề thi mẫu",
+      "Đề thi tổng hợp"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-7",
+    "type": "mcq",
+    "topic": "Ma trận sinh mã Cyclic (7,3)",
+    "prompt": "Xác định ma trận sinh cho mã Cyclic $(7,3)$ có đa thức sinh:\n$$g(x) = 1 + x^2 + x^3 + x^4$$",
+    "options": [
+      "$\\begin{bmatrix} 1 & 0 & 1 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 0 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 1 & 1 & 0 \\\\ 1 & 0 & 0 & 0 & 1 & 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 1 \\end{bmatrix}$"
+    ],
+    "correctIndex": 3,
+    "explanation": "Theo quy ước LSB-first, $g(x) = 1 + x^2 + x^3 + x^4$ ứng với hàng 1 là `1011100`. Dịch phải 1 và 2 vị trí ($xg(x)$, $x^2g(x)$) được hàng 2 `0101110` và hàng 3 `0010111` (phương án D).",
+    "sourceRef": "Đề thi mẫu — Câu 17",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-8",
+    "type": "short-answer",
+    "topic": "Mã hóa Cyclic (7,3)",
+    "prompt": "Cho bộ mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$. Tìm từ mã ứng với tổ hợp các dấu mang tin `010`.\nGhi chú: Điền đáp án ở dạng số nhị phân. Ví dụ: 0011010",
+    "acceptedAnswers": [
+      "1110010"
+    ],
+    "explanation": "Với quy ước LSB-first: dấu mang tin `010` $\\leftrightarrow a_i(x) = x \\implies x^4 a_i(x) = x^5$. Chia $x^5$ cho $g(x) = 1 + x^2 + x^3 + x^4$ được dư $r(x) = x + x^3$ (`0101`). Ghép phần dư bên trái và dấu mang tin bên phải thu được `1110010`.",
+    "sourceRef": "Đề thi mẫu — Câu 20; Đề thi K17 — Câu 10",
+    "examTags": [
+      "Đề thi mẫu",
+      "Đề thi K17"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-9",
+    "type": "mcq",
+    "topic": "Điều kiện bộ mã giải mã duy nhất",
+    "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
+    "options": [
+      "11, 10, 01, 011, 0001, 0000.",
+      "11, 10, 01, 001, 0001, 0000.",
+      "11, 10, 01, 001, 0010, 0000.",
+      "11, 10, 01, 010, 0001, 0000."
+    ],
+    "correctIndex": 1,
+    "explanation": "Bộ mã B thỏa điều kiện prefix (không có từ mã nào là tiền tố của từ mã khác) và bất đẳng thức Kraft $\\sum 2^{-n_i} = 3\\cdot 2^{-2} + 2^{-3} + 2\\cdot 2^{-4} = 1$. Các bộ mã A, C, D đều vi phạm tính prefix (`01` là tiền tố của `011`/`010`; `001` là tiền tố của `0010`).",
+    "sourceRef": "Đề thi mẫu — Câu 22; Đề thi (37.jpg) — Câu 37",
+    "examTags": [
+      "Đề thi mẫu",
+      "Đề thi tổng hợp"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-10",
+    "type": "mcq",
+    "topic": "Mã khống chế sai",
+    "prompt": "Với bộ mã có khả năng phát hiện và sửa sai cho trước, việc chọn số dấu mang tin phụ thuộc vào tham số nào sau đây?",
+    "options": [
+      "Khoảng cách cực tiểu",
+      "Phương pháp phân hoạch các từ mã.",
+      "Độ dài từ mã.",
+      "Số tin cần mã hóa."
+    ],
+    "correctIndex": 3,
+    "explanation": "Số dấu mang tin $k$ được xác định từ số lượng tin $S$ cần mã hóa ($k \\ge \\lceil \\log_m S \\rceil$); còn số dấu kiểm tra $r$ mới phụ thuộc khả năng phát hiện/sửa sai ($d_{\\min}$).",
+    "sourceRef": "Đề thi mẫu — Câu 27",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-11",
+    "type": "mcq",
+    "topic": "Biểu diễn đa thức từ mã",
+    "prompt": "Khi biểu diễn đa thức cho từ mã $\\alpha_i^5 = 11010$ ta sẽ được đa thức nào sau đây?",
+    "options": [
+      "$\\alpha_i(x) = 1 + x + x^3$",
+      "$\\alpha_i(x) = x^2 + x^4$",
+      "$\\alpha_i(x) = x^3 + x^5$",
+      "$\\alpha_i(x) = x + x^2 + x^4$"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theo quy ước LSB-first ($a_0$ bên trái): `11010` $\\leftrightarrow 1\\cdot x^0 + 1\\cdot x^1 + 0\\cdot x^2 + 1\\cdot x^3 + 0\\cdot x^4 = 1 + x + x^3$.",
+    "sourceRef": "Đề thi mẫu — Câu 29",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-12",
+    "type": "short-answer",
+    "topic": "Mã Huffman",
+    "prompt": "Cho nguồn tin gồm các tin như sau:\n$$\\begin{pmatrix} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 & a_8 \\\\ \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{8} & \\frac{1}{32} & \\frac{1}{32} & \\frac{1}{32} & \\frac{1}{64} & \\frac{1}{64} \\end{pmatrix}$$\nTheo phương thức lập mã Huffman với quy ước nhánh trên là `1` nhánh dưới là `0`. Hãy cho biết từ mã dùng để mã hóa cho tin $a_7$.\nGhi chú: Điền đáp án ở dạng số nhị phân. Ví dụ: 011001",
+    "acceptedAnswers": [
+      "000101"
+    ],
+    "explanation": "Sắp xếp giảm dần xác suất và gộp lần lượt hai xác suất nhỏ nhất (nhánh trên gán `1`, nhánh dưới gán `0`), tin $a_7$ ($1/64$) nhận được từ mã `000101`.",
+    "sourceRef": "Đề thi mẫu — Câu 38",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-13",
+    "type": "mcq",
+    "topic": "Điều kiện bộ mã giải mã duy nhất",
+    "prompt": "Bộ mã nào sau đây KHÔNG được dùng để mã hóa cho các tin của nguồn rời rạc?",
+    "options": [
+      "0, 100, 101, 110, 1110, 1111.",
+      "0, 100, 011, 110, 1110, 1111.",
+      "1, 00, 010, 0110, 0111.",
+      "0, 11, 101, 1000, 1001."
+    ],
+    "correctIndex": 1,
+    "explanation": "Trong phương án B, từ mã `0` là tiền tố (prefix) của `011`, nên không thỏa mãn tính prefix và không giải mã duy nhất tức thời được. Ba bộ mã còn lại đều thỏa mãn prefix và Kraft.",
+    "sourceRef": "Đề thi mẫu — Câu 39",
+    "examTags": [
+      "Đề thi mẫu"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-14",
+    "type": "mcq",
+    "topic": "Đa thức sinh mã Cyclic",
+    "prompt": "Thuộc tính của đa thức sinh của một bộ mã Cyclic $C(n,k)$?",
+    "options": [
+      "Đa thức sinh là một nhân tử của nhị thức $x^{n+1}$.",
+      "Thành phần tự do của đa thức sinh luôn bằng 1.",
+      "Bậc cao nhất của đa thức sinh xác định số dấu mang tin của bộ mã.",
+      "Tất cả phương án trên."
+    ],
+    "correctIndex": 1,
+    "explanation": "Lưu ý errata của đề gốc: (A) viết nhầm $x^{n+1}$ (đúng phải là ước của $x^n + 1$), (C) sai vì bậc cao nhất của $g(x)$ là $r = n - k$ (số dấu *kiểm tra*, không phải số dấu mang tin $k$). Do đó chỉ có (B) đúng: hệ số tự do của $g(x)$ luôn bằng 1.",
+    "sourceRef": "Đề thi mẫu — Câu 40; Đề thi K17 — Câu 8",
+    "examTags": [
+      "Đề thi mẫu",
+      "Đề thi K17"
+    ],
+    "sourceKind": "exam"
+  },
+  {
+    "id": "ch3-exam-15",
     "type": "mcq",
     "topic": "Khả năng chống nhiễu của bộ mã đều",
     "prompt": "Khả năng chống nhiễu của bộ mã đều phụ thuộc vào nhân tố cụ thể nào sau đây?",
@@ -182,10 +479,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Đề thi K16",
       "Thi giữa kì",
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-2",
+    "id": "ch3-exam-16",
     "type": "mcq",
     "topic": "Mã hóa thống kê tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, sử dụng phương pháp mã hóa thống kê tối ưu cho một nguồn rời rạc biết: $p(a_1) = 0{,}25\\,(1/4)$; $p(a_2) = 0{,}25\\,(1/4)$; $p(a_4) = 0{,}25\\,(1/4)$; $p(a_5) = 0{,}03125$; $p(a_6) = 0{,}0078125$; $p(a_7) = 0{,}03125$; $p(a_9) = 0{,}015625$; $p(a_{10}) = 0{,}015625$; $p(a_{11}) = 0{,}0078125$. Tìm phân bố xác suất của hai tin còn lại để phép mã hóa có tính kinh tế cao nhất.",
@@ -202,10 +500,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Đề cương K16",
       "Thi giữa kì",
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-3",
+    "id": "ch3-exam-17",
     "type": "mcq",
     "topic": "Mã hóa hệ thống Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x + x^3$. Tìm từ mã ứng với tin có tổ hợp các dấu mang tin là $1011$ (theo quy ước bit kiểm tra ở bên trái).",
@@ -220,10 +519,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đáp án lớp thầy Đoàn — Câu 11; Đề cương K16 (Đề 5) — Câu 26",
     "examTags": [
       "Đề cương K16"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-4",
+    "id": "ch3-exam-18",
     "type": "mcq",
     "topic": "Điều kiện thiết lập bộ mã",
     "prompt": "Điều kiện của việc thiết lập một bộ mã là gì?",
@@ -238,10 +538,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đáp án lớp thầy Đoàn — Câu 15; Đề cương K16 (Đề 5) — Câu 1",
     "examTags": [
       "Đề cương K16"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-5",
+    "id": "ch3-exam-19",
     "type": "mcq",
     "topic": "Giải mã và tìm véc tơ sai mã Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x + x^3$. Tìm véc tơ sai khi phía thu nhận được tổ hợp mã $1010010$ (theo quy ước LSB-first).",
@@ -258,10 +559,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Đề cương K16",
       "Thi giữa kì",
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-6",
+    "id": "ch3-exam-20",
     "type": "mcq",
     "topic": "Độ dài trung bình từ mã tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu. Tìm độ dài trung bình của từ mã khi mã hóa cho các tin của nguồn rời rạc sau:\n$$A = \\begin{array}{c|ccccccccc} a_i & a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 & a_8 & a_9 \\\\ \\hline p(a_i) & \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{64} & \\frac{1}{64} & \\frac{1}{64} & \\frac{1}{64} \\end{array}$$",
@@ -277,10 +579,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "examTags": [
       "Đề cương K16",
       "Thi giữa kì"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-7",
+    "id": "ch3-exam-21",
     "type": "mcq",
     "topic": "Điều kiện Prefix của bộ mã",
     "prompt": "Bộ mã nào sau đây không được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -296,10 +599,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "examTags": [
       "Đề cương K16",
       "Thi giữa kì"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-8",
+    "id": "ch3-exam-22",
     "type": "mcq",
     "topic": "Nhận dạng bộ mã Prefix hợp lệ",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -317,10 +621,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Thi giữa kì",
       "Giữa kì 2024 L06",
       "Ôn tập 2023–2024"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-9",
+    "id": "ch3-exam-23",
     "type": "mcq",
     "topic": "Phương pháp biểu diễn mã",
     "prompt": "Những phương pháp biểu diễn mã nào có thể cho ta nhận ra nguyên tắc của việc mã hóa và giải mã?",
@@ -337,10 +642,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Đề thi K16",
       "Giữa kì 2024 L06",
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-10",
+    "id": "ch3-exam-24",
     "type": "short-answer",
     "topic": "Mã hóa Cyclic bằng ma trận sinh",
     "prompt": "Cho bộ mã Cyclic $(7,4)$ có ma trận sinh như sau:\n$$G = \\left[\\begin{array}{ccccccc} 1 & 0 & 1 & 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 0 & 1 & 0 & 1 & 1 \\end{array}\\right]$$\nXác định từ mã ứng với tổ hợp dấu mang tin $0011$ (điền đáp án ở dạng số nhị phân).",
@@ -351,28 +657,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 2",
     "examTags": [
       "Đề thi K17"
-    ]
-  },
-  {
-    "id": "ch3-exam-11",
-    "type": "mcq",
-    "topic": "Thuộc tính đa thức sinh mã Cyclic",
-    "prompt": "Thuộc tính của đa thức sinh của một bộ mã Cyclic $C(n,k)$ là gì?",
-    "options": [
-      "Đa thức sinh là một nhân tử của nhị thức $x^{n+1}$.",
-      "Thành phần tự do của đa thức sinh luôn bằng 1.",
-      "Bậc cao nhất của đa thức sinh xác định số dấu mang tin của bộ mã.",
-      "Tất cả phương án trên."
     ],
-    "correctIndex": 1,
-    "explanation": "Đa thức sinh $g(x)$ của mã Cyclic $(n,k)$ là ước của $x^n + 1$ (không phải $x^{n+1}$) và bậc của $g(x)$ bằng số dấu kiểm tra $r = n - k$ (không phải số dấu mang tin $k$). Chỉ có nhận định \"Thành phần tự do của đa thức sinh luôn bằng 1\" là hoàn toàn đúng.",
-    "sourceRef": "Đề thi K17 — Câu 8",
-    "examTags": [
-      "Đề thi K17"
-    ]
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-12",
+    "id": "ch3-exam-25",
     "type": "mcq",
     "topic": "Tiền tố (Prefix) của từ mã",
     "prompt": "Prefix của từ mã $\\alpha_i^7 = 1001011$ là giá trị nào sau đây?",
@@ -387,24 +676,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 9",
     "examTags": [
       "Đề thi K17"
-    ]
-  },
-  {
-    "id": "ch3-exam-13",
-    "type": "short-answer",
-    "topic": "Mã hóa Cyclic hệ thống",
-    "prompt": "Cho bộ mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$. Tìm từ mã ứng với tổ hợp các dấu mang tin $010$ (điền đáp án ở dạng số nhị phân).",
-    "acceptedAnswers": [
-      "1110010"
     ],
-    "explanation": "Theo quy ước LSB-first (bit kiểm tra đặt bên trái), tổ hợp mang tin $m = 010$ ứng với $m(x) = x$. Nhân với $x^{n-k} = x^4$ được $x^5$. Chia $x^5$ cho $g(x) = 1 + x^2 + x^3 + x^4$ trên $GF(2)$ cho phần dư $r(x) = 1 + x + x^2 \\leftrightarrow 1110$. Ghép phần kiểm tra bên trái và phần tin bên phải thu được từ mã $1110010$.",
-    "sourceRef": "Đề thi K17 — Câu 10",
-    "examTags": [
-      "Đề thi K17"
-    ]
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-14",
+    "id": "ch3-exam-26",
     "type": "mcq",
     "topic": "Hệ số nén tin của nguồn rời rạc",
     "prompt": "Cho một nguồn rời rạc:\n$$A = \\left(\\begin{array}{ccccccc} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 \\\\ \\frac{1}{2} & \\frac{1}{8} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} \\end{array}\\right)$$\nTìm hệ số nén tin $\\mu_1$ của nguồn rời rạc trên.",
@@ -419,10 +695,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 15",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-15",
+    "id": "ch3-exam-27",
     "type": "mcq",
     "topic": "Mã hóa thống kê tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu cho một nguồn rời rạc $A = \\{a_i, p(a_i);\\; i = 1 \\div 9\\}$. Cho biết: $p(a_1) = 0{,}5$; $p(a_2) = 0{,}25$; $p(a_3) = 0{,}0625$; $p(a_4) = 0{,}0625$; $p(a_5) = 0{,}03125$; $p(a_6) = 0{,}015625$; $p(a_7) = 0{,}0078125$. Tìm xác suất của các tin còn lại để phép mã hóa có tính kinh tế cao nhất.",
@@ -437,10 +714,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 16",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-16",
+    "id": "ch3-exam-28",
     "type": "mcq",
     "topic": "Biểu diễn đa thức của từ mã",
     "prompt": "Khi biểu diễn đa thức cho từ mã $\\alpha_i^6 = 110101$ ta sẽ được đa thức nào sau đây?",
@@ -455,10 +733,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 17",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-17",
+    "id": "ch3-exam-29",
     "type": "mcq",
     "topic": "Tính chất tiền tố của bộ mã",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -473,10 +752,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 20",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-18",
+    "id": "ch3-exam-30",
     "type": "short-answer",
     "topic": "Giải mã sửa sai Cyclic",
     "prompt": "Cho bộ mã sửa sai Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x + x^3$. Tìm tổ hợp mã đúng khi phía thu nhận được tổ hợp mã $1001001$ (điền đáp án ở dạng nhị phân).",
@@ -487,10 +767,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 21",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-19",
+    "id": "ch3-exam-31",
     "type": "mcq",
     "topic": "Ma trận sinh của mã Cyclic",
     "prompt": "Xác định ma trận sinh cho mã Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x + x^2 + x^4$.",
@@ -505,10 +786,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 22",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-20",
+    "id": "ch3-exam-32",
     "type": "mcq",
     "topic": "Ý nghĩa của Syndrom",
     "prompt": "Syndrom của một véc tơ mã cho biết điều gì?",
@@ -523,10 +805,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 24",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-21",
+    "id": "ch3-exam-33",
     "type": "short-answer",
     "topic": "Lập mã Huffman",
     "prompt": "Cho nguồn tin gồm các tin như sau:\n$$\\left(\\begin{array}{ccccccc} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 \\\\ \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{32} \\end{array}\\right)$$\nTheo phương thức lập mã Huffman với quy ước nhánh trên là $0$, nhánh dưới là $1$, hãy cho biết từ mã dùng để mã hóa cho tin $a_7$ (điền đáp án ở dạng số nhị phân).",
@@ -537,10 +820,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 25",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-22",
+    "id": "ch3-exam-34",
     "type": "short-answer",
     "topic": "Khoảng cách Hamming giữa hai từ mã",
     "prompt": "Cho hai từ mã $\\alpha_i^8 = 01001101$ và $\\alpha_j^8 = 11011010$. Hãy cho biết khoảng cách giữa hai từ mã trên (điền đáp án ở dạng số thập phân).",
@@ -552,28 +836,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 28",
     "examTags": [
       "Đề thi K17"
-    ]
-  },
-  {
-    "id": "ch3-exam-23",
-    "type": "mcq",
-    "topic": "Độ dài trung bình từ mã tối ưu",
-    "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu. Tìm độ dài trung bình của từ mã khi mã hóa cho các tin của nguồn rời rạc được cho như sau:\n$$A = \\left(\\begin{array}{ccccccccc} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 & a_8 & a_9 \\\\ \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{64} & \\frac{1}{128} & \\frac{1}{128} \\end{array}\\right)$$",
-    "options": [
-      "2,109 (Dấu)",
-      "1,019 (Dấu)",
-      "1,039 (Dấu)",
-      "2,139 (Dấu)"
     ],
-    "correctIndex": 0,
-    "explanation": "Vì mọi xác suất đều có dạng $2^{-k}$, độ dài trung bình của mã tối ưu bằng Entropy nguồn: $L_{\\text{tb}} = \\frac{1}{2}\\cdot 1 + \\frac{1}{4}\\cdot 2 + 3\\cdot\\frac{1}{16}\\cdot 4 + \\frac{1}{32}\\cdot 5 + \\frac{1}{64}\\cdot 6 + 2\\cdot\\frac{1}{128}\\cdot 7 = 2{,}109375 \\approx 2{,}109\\text{ (Dấu)}$.",
-    "sourceRef": "Đề thi K17 — Câu 31",
-    "examTags": [
-      "Đề thi K17"
-    ]
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-24",
+    "id": "ch3-exam-35",
     "type": "mcq",
     "topic": "Các phương pháp biểu diễn mã",
     "prompt": "Có thể sử dụng phương pháp nào sau đây để biểu diễn mã?",
@@ -588,10 +855,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 36",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-25",
+    "id": "ch3-exam-36",
     "type": "mcq",
     "topic": "Tính chất tiền tố của bộ mã",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây KHÔNG được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -607,10 +875,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "examTags": [
       "Đề thi K17",
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-26",
+    "id": "ch3-exam-37",
     "type": "short-answer",
     "topic": "Tìm véc tơ sai của mã Cyclic",
     "prompt": "Khi truyền trên kênh truyền có nhiễu, người ta sử dụng mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x^2 + x^3 + x^4$. Tìm véc tơ sai khi phía thu nhận được tổ hợp mã $1011011$ (điền đáp án ở dạng nhị phân).",
@@ -621,10 +890,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi K17 — Câu 40",
     "examTags": [
       "Đề thi K17"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-27",
+    "id": "ch3-exam-38",
     "type": "short-answer",
     "topic": "Giải mã Cyclic tìm véc tơ sai",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$. Tìm véc tơ sai (dạng nhị phân $7$ bit) khi phía thu nhận được tổ hợp mã $0110110$.",
@@ -635,10 +905,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (5.jpg) — Câu 5",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-28",
+    "id": "ch3-exam-39",
     "type": "short-answer",
     "topic": "Mã hóa Huffman",
     "prompt": "Cho nguồn tin gồm các tin như sau:\n$$\\begin{pmatrix} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 \\\\ \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{64} & \\frac{1}{64} \\end{pmatrix}$$\nHãy lập cây mã Huffman với quy ước nhánh trên là $0$, nhánh dưới là $1$. Hãy cho biết từ mã (dạng nhị phân) dùng để mã hóa cho tin $a_3$.",
@@ -650,28 +921,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (6.jpg) — Câu 6",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
-  },
-  {
-    "id": "ch3-exam-29",
-    "type": "mcq",
-    "topic": "Tiền tố (Prefix) của từ mã",
-    "prompt": "Prefix của từ mã $\\alpha_i^7 = 1011001$ là:",
-    "options": [
-      "011011",
-      "101100",
-      "011001",
-      "110110"
     ],
-    "correctIndex": 1,
-    "explanation": "Prefix (tiền tố) của một từ mã là chuỗi các dấu mã bắt đầu từ vị trí đầu tiên bên trái của từ mã đó. Lấy $6$ bit đầu của $1011001$ ta được $101100$.",
-    "sourceRef": "Đề thi (7.jpg) — Câu 7",
-    "examTags": [
-      "Đề thi tổng hợp"
-    ]
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-30",
+    "id": "ch3-exam-40",
     "type": "mcq",
     "topic": "Độ dài trung bình từ mã tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu. Tìm độ dài trung bình của từ mã khi mã hóa cho các tin của nguồn rời rạc được cho như sau:\n$$A = \\begin{pmatrix} a_1 & a_2 & a_3 & a_4 & a_5 & a_6 & a_7 & a_8 & a_9 \\\\ \\frac{1}{2} & \\frac{1}{8} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{64} & \\frac{1}{64} \\end{pmatrix}$$",
@@ -686,10 +940,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (10.jpg) — Câu 10",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-31",
+    "id": "ch3-exam-41",
     "type": "mcq",
     "topic": "Biểu diễn đa thức cho từ mã",
     "prompt": "Khi biểu diễn đa thức cho từ mã $\\alpha_i^7 = 1100101$ ta sẽ được đa thức nào sau đây?",
@@ -704,10 +959,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (12.jpg) — Câu 12",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-32",
+    "id": "ch3-exam-42",
     "type": "mcq",
     "topic": "Biểu diễn cây mã",
     "prompt": "Khi biểu diễn \"Cây mã\" cho bộ mã nào đó. Nút lá cho ta biết những thông tin nào sau đây?",
@@ -722,25 +978,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (23.jpg) — Câu 23",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
-  },
-  {
-    "id": "ch3-exam-33",
-    "type": "short-answer",
-    "topic": "Khoảng cách Hamming giữa hai từ mã",
-    "prompt": "Cho hai từ mã $\\alpha_i^8 = 01011101$, $\\alpha_j^8 = 10010010$. Hãy cho biết khoảng cách giữa hai từ mã trên (dạng số thập phân).",
-    "acceptedAnswers": [
-      "6"
     ],
-    "numericTolerance": 0.0,
-    "explanation": "So sánh từng bit của $01011101$ và $10010010$ ($01011101 \\oplus 10010010 = 11001111$), có $6$ vị trí bit khác nhau nên khoảng cách Hamming $d(\\alpha_i^8, \\alpha_j^8) = 6$.",
-    "sourceRef": "Đề thi (24.jpg) — Câu 24",
-    "examTags": [
-      "Đề thi tổng hợp"
-    ]
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-34",
+    "id": "ch3-exam-43",
     "type": "mcq",
     "topic": "Điều kiện Prefix của bộ mã",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây KHÔNG được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -755,10 +997,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (26.jpg) — Câu 26",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-35",
+    "id": "ch3-exam-44",
     "type": "mcq",
     "topic": "Khả năng chống nhiễu của bộ mã đều",
     "prompt": "Khả năng chống nhiễu của bộ mã đều, phụ thuộc vào nhân tố cụ thể nào sau đây?",
@@ -773,10 +1016,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (27.jpg) — Câu 27",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-36",
+    "id": "ch3-exam-45",
     "type": "mcq",
     "topic": "Tính kinh tế khi mã hóa thống kê tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu cho một nguồn rời rạc $A = \\{a_i, p(a_i); i = 1 \\div 8\\}$. Cho biết:\n$$p(a_1) = 0{,}25;\\quad p(a_2) = 0{,}25;\\quad p(a_3) = 0{,}125$$\n$$p(a_4) = 0{,}125;\\quad p(a_5) = 0{,}0625;\\quad p(a_6) = 0{,}03125$$\nTìm xác suất của các tin còn lại để phép mã hóa có tính kinh tế cao nhất.",
@@ -791,10 +1035,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (30.jpg) — Câu 30",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-37",
+    "id": "ch3-exam-46",
     "type": "mcq",
     "topic": "Ma trận sinh của mã Cyclic",
     "prompt": "Xác định ma trận sinh cho mã Cyclic $(7,4)$ có đa thức sinh:\n$$g(x) = 1 + x^2 + x^3.$$",
@@ -809,10 +1054,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (31.jpg) — Câu 31",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-38",
+    "id": "ch3-exam-47",
     "type": "short-answer",
     "topic": "Mã hóa Cyclic từ ma trận sinh",
     "prompt": "Cho bộ mã Cyclic $(7,3)$ có ma trận sinh như sau:\n$$G = \\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & 1 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 1 & 1 & 1 \\end{bmatrix}$$\nXác định từ mã (dạng nhị phân $7$ bit) ứng với tổ hợp dấu mang tin $001$.",
@@ -823,10 +1069,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (32.jpg) — Câu 32",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-39",
+    "id": "ch3-exam-48",
     "type": "short-answer",
     "topic": "Mã hóa Cyclic từ đa thức sinh",
     "prompt": "Cho bộ mã sửa sai Cyclic $(7,3)$ có đa thức sinh $g(x) = 1 + x + x^2 + x^4$. Tìm từ mã (dạng nhị phân $7$ bit) ứng với tổ hợp các dấu mang tin $110$.",
@@ -837,10 +1084,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (33.jpg) — Câu 33",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-40",
+    "id": "ch3-exam-49",
     "type": "mcq",
     "topic": "Phương pháp giải mã Cyclic",
     "prompt": "Phương pháp giải mã nào sau đây có thể được dùng để giải mã cho mã Cyclic?",
@@ -855,10 +1103,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (36.jpg) — Câu 36",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-41",
+    "id": "ch3-exam-50",
     "type": "short-answer",
     "topic": "Sửa sai mã Cyclic",
     "prompt": "Cho bộ mã sửa sai Cyclic $(7,4)$ có đa thức sinh $g(x) = 1 + x^2 + x^3$. Tìm tổ hợp mã đúng (dạng nhị phân $7$ bit) khi phía thu nhận được tổ hợp mã $0011010$.",
@@ -869,10 +1118,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề thi (39.jpg) — Câu 39",
     "examTags": [
       "Đề thi tổng hợp"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-42",
+    "id": "ch3-exam-51",
     "type": "mcq",
     "topic": "Điều kiện thiết lập bộ mã",
     "prompt": "Bạn hãy đưa ra điều kiện của việc thiết lập một bộ mã:",
@@ -889,10 +1139,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
       "Thi giữa kì",
       "Giữa kì 2024 L06",
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-43",
+    "id": "ch3-exam-52",
     "type": "mcq",
     "topic": "Mã hóa hệ thống mã Cyclic",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x + x^3$. Tìm từ mã ứng với tin có tổ hợp các dấu mang tin $1011$.",
@@ -908,10 +1159,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "examTags": [
       "Thi giữa kì",
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-44",
+    "id": "ch3-exam-53",
     "type": "mcq",
     "topic": "Khái niệm mã hóa",
     "prompt": "Ý niệm nào sau đây về mã hóa được xem là không xác đáng?",
@@ -926,10 +1178,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L06 — Câu 9",
     "examTags": [
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-45",
+    "id": "ch3-exam-54",
     "type": "mcq",
     "topic": "Điều kiện bộ mã Prefix",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -944,10 +1197,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L06 — Câu 14",
     "examTags": [
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-46",
+    "id": "ch3-exam-55",
     "type": "mcq",
     "topic": "Điều kiện bộ mã Prefix",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây không được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -962,10 +1216,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L06 — Câu 20",
     "examTags": [
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-47",
+    "id": "ch3-exam-56",
     "type": "mcq",
     "topic": "Điều kiện bộ mã Prefix",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây không được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -980,10 +1235,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L06 — Câu 26",
     "examTags": [
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-48",
+    "id": "ch3-exam-57",
     "type": "mcq",
     "topic": "Độ dài trung bình từ mã",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu. Tìm độ dài trung bình của từ mã khi mã hóa cho các tin của nguồn rời rạc được cho như sau:\n$$\\begin{array}{c|ccccccccc} A & a_{1} & a_{2} & a_{3} & a_{4} & a_{5} & a_{6} & a_{7} & a_{8} & a_{9} \\\\ \\hline p(a_i) & \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{64} & \\frac{1}{64} & \\frac{1}{64} & \\frac{1}{64} \\end{array}$$",
@@ -998,10 +1254,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L06 — Câu 39",
     "examTags": [
       "Giữa kì 2024 L06"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-49",
+    "id": "ch3-exam-58",
     "type": "mcq",
     "topic": "Hệ số nén tin",
     "prompt": "Cho một nguồn rời rạc:\n$$\\begin{array}{c|ccccccc} A & a_{1} & a_{2} & a_{3} & a_{4} & a_{5} & a_{6} & a_{7} \\\\ \\hline p(a_i) & \\frac{1}{2} & \\frac{1}{8} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} & \\frac{1}{16} \\end{array}$$\nTìm hệ số nén tin của nguồn rời rạc trên.",
@@ -1016,10 +1273,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 7",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-50",
+    "id": "ch3-exam-59",
     "type": "mcq",
     "topic": "Giải mã Cyclic",
     "prompt": "Cyclic là bộ mã được ứng dụng rộng rãi trong các hệ thống truyền tin. Phương pháp giải mã nào sau đây có thể được dùng để giải mã cho mã Cyclic?",
@@ -1034,10 +1292,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 13",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-51",
+    "id": "ch3-exam-60",
     "type": "mcq",
     "topic": "Biểu diễn đồ hình kết cấu",
     "prompt": "Những phương pháp biểu diễn mã nào có thể cho ta nhận ra cấu trúc của thiết bị tạo mã và giải mã?",
@@ -1052,10 +1311,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 14",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-52",
+    "id": "ch3-exam-61",
     "type": "mcq",
     "topic": "Trọng số của từ mã",
     "prompt": "Cho từ mã `0110011`, trọng số của từ mã nhận giá trị nào trong các giá trị sau đây?",
@@ -1070,10 +1330,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 15",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-53",
+    "id": "ch3-exam-62",
     "type": "mcq",
     "topic": "Độ dài trung bình từ mã",
     "prompt": "Tìm độ dài trung bình của từ mã khi mã hóa cho các tin của nguồn rời rạc được cho như sau:\n$$\\begin{array}{c|ccccccc} A & a_{1} & a_{2} & a_{3} & a_{4} & a_{5} & a_{6} & a_{7} \\\\ \\hline p(a_i) & \\frac{1}{2} & \\frac{1}{8} & \\frac{1}{8} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{32} \\end{array}$$",
@@ -1088,10 +1349,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 16",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-54",
+    "id": "ch3-exam-63",
     "type": "mcq",
     "topic": "Điều kiện bộ mã Prefix",
     "prompt": "Bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -1106,10 +1368,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 17",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-55",
+    "id": "ch3-exam-64",
     "type": "mcq",
     "topic": "Mã hóa Cyclic (7,4)",
     "prompt": "Cho bộ mã sửa sai Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x + x^3$. Tìm từ mã ứng với tin có tổ hợp các dấu mang tin `1011`.",
@@ -1124,10 +1387,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 18",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-56",
+    "id": "ch3-exam-65",
     "type": "mcq",
     "topic": "Mã hóa Huffman",
     "prompt": "Cho nguồn tin gồm các tin như sau:\n$$\\begin{array}{c|ccccccc} A & a_{1} & a_{2} & a_{3} & a_{4} & a_{5} & a_{6} & a_{7} \\\\ \\hline p(a_i) & \\frac{1}{2} & \\frac{1}{4} & \\frac{1}{8} & \\frac{1}{16} & \\frac{1}{32} & \\frac{1}{64} & \\frac{1}{64} \\end{array}$$\nHãy lập cây mã Huffman với quy ước nhánh trên là `0`, nhánh dưới là `1`. Hãy cho biết từ mã dùng để mã hóa cho tin $a_5$.",
@@ -1142,10 +1406,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 19",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-57",
+    "id": "ch3-exam-66",
     "type": "mcq",
     "topic": "Giải mã Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x + x^3$. Tìm tổ hợp mã đúng khi phía thu nhận được tổ hợp mã `1010010`.",
@@ -1160,10 +1425,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Giữa kì 2024 L02 — Câu 20",
     "examTags": [
       "Giữa kì 2024 L02"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-58",
+    "id": "ch3-exam-67",
     "type": "mcq",
     "topic": "Khả năng chống nhiễu của bộ mã đều",
     "prompt": "Khả năng chống nhiễu của bộ mã đều phụ thuộc trực tiếp vào nhân tố nào?",
@@ -1178,10 +1444,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 12",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-59",
+    "id": "ch3-exam-68",
     "type": "mcq",
     "topic": "Đồ hình cây mã",
     "prompt": "Khi mô tả bộ mã thông qua đồ hình cây mã, ta có thể rút ra được kết luận nào sau đây?",
@@ -1196,10 +1463,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 13",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-60",
+    "id": "ch3-exam-69",
     "type": "mcq",
     "topic": "Giải mã Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x + x^3$. Chỉ ra tổ hợp mã đúng khi phía thu nhận được tổ hợp mã sau: `1110101`.",
@@ -1214,10 +1482,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 23",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-61",
+    "id": "ch3-exam-70",
     "type": "mcq",
     "topic": "Mã hóa Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x^2 + x^3$. Tìm từ mã ứng với tin có tổ hợp các dấu mang tin `1101`.",
@@ -1232,10 +1501,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 24",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-62",
+    "id": "ch3-exam-71",
     "type": "mcq",
     "topic": "Điều kiện bộ mã Prefix",
     "prompt": "Khi truyền tin trên kênh không nhiễu, bộ mã nào sau đây được dùng để mã hóa cho các tin của nguồn rời rạc?",
@@ -1250,10 +1520,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 27",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-63",
+    "id": "ch3-exam-72",
     "type": "mcq",
     "topic": "Thuật toán chia dịch vòng",
     "prompt": "Số lần dịch “xuôi” hoặc dịch “ngược” trong thuật toán chia dịch vòng phụ thuộc vào yếu tố nào?",
@@ -1268,10 +1539,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 28",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-64",
+    "id": "ch3-exam-73",
     "type": "mcq",
     "topic": "Thiết kế bộ mã chống nhiễu",
     "prompt": "Khi xây dựng bộ mã có khả năng phát hiện và sửa sai cho trước, số tổ hợp mã sai được tính toán dựa vào yếu tố nào?",
@@ -1286,10 +1558,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 32",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-65",
+    "id": "ch3-exam-74",
     "type": "mcq",
     "topic": "Mã hóa thống kê tối ưu",
     "prompt": "Khi truyền tin trên kênh không nhiễu, ta sử dụng phương pháp mã hóa thống kê tối ưu cho một nguồn rời rạc $A = \\{a_i, p(a_i); i = 1 \\div 9\\}$. Cho biết: $p(a_1) = 0{,}5$; $p(a_2) = 0{,}0625$; $p(a_3) = 0{,}0625$; $p(a_4) = 0{,}03125$; $p(a_5) = 0{,}03125$; $p(a_6) = 0{,}015625$; $p(a_7) = 0{,}03125$. Tìm xác suất của các tin còn lại để phép mã hóa có tính kinh tế cao nhất.",
@@ -1304,10 +1577,11 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 33",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   },
   {
-    "id": "ch3-exam-66",
+    "id": "ch3-exam-75",
     "type": "mcq",
     "topic": "Giải mã Cyclic (7,4)",
     "prompt": "Khi truyền tin trên kênh có nhiễu, người ta sử dụng mã Cyclic $(7,4)$ có đa thức sinh được cho như sau: $g(x) = 1 + x + x^3$. Chỉ ra véc tơ sai khi phía thu nhận được tổ hợp mã sau: `1010010`.",
@@ -1322,6 +1596,7 @@ export const chapter3ExamQuizzes: QuizQuestion[] = [
     "sourceRef": "Đề cuối kì 2021-2022 — Câu 40",
     "examTags": [
       "Đề cuối kì 2021-2022"
-    ]
+    ],
+    "sourceKind": "exam"
   }
 ];
